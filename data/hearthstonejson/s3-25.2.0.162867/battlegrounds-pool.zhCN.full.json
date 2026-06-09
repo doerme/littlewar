@@ -1,0 +1,3556 @@
+[
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 64045,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 64042,
+    "health": 4,
+    "id": "BGS_116",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "刷新畸体",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战吼：</b>你下一次<b>刷新</b>酒馆的消耗为（0）枚铸币。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 96775,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 96774,
+    "health": 1,
+    "id": "BG25_045",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "刺棘船长",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在一张卡牌被置入你的手牌后，直到下个回合，获得+1生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 70150,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 70143,
+    "health": 1,
+    "id": "BG20_100",
+    "isBattlegroundsPoolMinion": true,
+    "name": "剃刀沼泽地卜师",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战吼：</b>获得一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 64041,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 64038,
+    "health": 2,
+    "id": "BGS_115",
+    "isBattlegroundsPoolMinion": true,
+    "name": "商贩元素",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "当你出售本随从时，将一张2/2的元素牌置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 95248,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 95246,
+    "health": 1,
+    "id": "BG25_001",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "REBORN",
+      "TAUNT"
+    ],
+    "name": "复活的骑兵",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>嘲讽</b>，<b>复生</b>",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 92874,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92871,
+    "health": 2,
+    "id": "BG23_352",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "小费酒客",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在你的回合结束时，如果你有未花费的铸币，获得+1/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 74661,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 74659,
+    "health": 4,
+    "id": "BG21_027",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "异变多彩龙",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在你提升酒馆等级后，每有一条友方的龙，便获得+1攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 59679,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 59670,
+    "health": 3,
+    "id": "BGS_004",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "愤怒编织者",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 92427,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92400,
+    "health": 1,
+    "id": "BG24_009",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "挑食魔犬",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战吼：</b>随机吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 70148,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70147,
+    "health": 2,
+    "id": "BG20_301",
+    "isBattlegroundsPoolMinion": true,
+    "name": "晾膘的游客",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "当你出售本随从时，获得2张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 86781,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 86779,
+    "health": 4,
+    "id": "BG22_401",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "沼泽前锋",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在你召唤一个鱼人后，获得+1攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 62262,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 61061,
+    "health": 1,
+    "id": "BGS_061",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "海盗无赖",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>亡语：</b>召唤一个1/1的海盗并使其立即发起攻击。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 73015,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 72387,
+    "health": 1,
+    "id": "BG21_022",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD"
+    ],
+    "name": "狗狗机器人",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>圣盾</b>",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 62186,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 61055,
+    "health": 2,
+    "id": "BGS_055",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "甲板杂兵",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战吼：</b>提升酒馆等级所需的铸币减少（1）枚。",
+    "type": "MINION"
+  },
+  {
+    "attack": 0,
+    "battlegroundsPremiumDbfId": 97596,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 97594,
+    "health": 3,
+    "id": "BG24_300",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "瞌睡雏龙",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b><b>嘲讽</b></b>。每当该随从受到攻击时，永久获得+1攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 74911,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 74910,
+    "health": 1,
+    "id": "BG21_029",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "粗鄙小鬼",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>亡语：</b>召唤两个1/1的小鬼。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 60642,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 59968,
+    "health": 2,
+    "id": "BGS_019",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "红色雏龙",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战斗开始时：</b>随机对一个敌方随从造成等同于友方龙的数量的\n伤害。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 95272,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 95271,
+    "health": 4,
+    "id": "BG25_013",
+    "isBattlegroundsPoolMinion": true,
+    "name": "腐皮豺狼人",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "在本场战斗中，每有一个友方随从死亡，便具有+1攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 82646,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80740,
+    "health": 1,
+    "id": "BG23_002",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "贝类收藏家",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>战吼：</b>将一张铸币置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 80757,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80738,
+    "health": 3,
+    "id": "BG23_000",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "迷你侍从",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsNormalDbfId": 70801,
+    "battlegroundsPremiumDbfId": 70801,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 70790,
+    "health": 2,
+    "id": "BG19_010",
+    "isBattlegroundsPoolMinion": true,
+    "name": "下水道老鼠",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "referencedTags": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>亡语：</b>召唤一只2/3并具有<b>嘲讽</b>的龟。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 70168,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70162,
+    "health": 3,
+    "id": "BG20_102",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "坚牙野猪人",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在<b>鲜血宝石</b>被用于该随从后，直到下个回合，获得<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 87062,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 87060,
+    "elite": true,
+    "health": 4,
+    "id": "BG22_202",
+    "isBattlegroundsPoolMinion": true,
+    "name": "塔德",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "当你出售本随从时，随机将另一张鱼人牌置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 97538,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 97537,
+    "health": 3,
+    "id": "BG25_033",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "尸体提炼师",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>复仇（4）：</b>出售本随从可多获得1枚铸币。4<b>复仇（4）：</b>出售本随从可多获得1枚铸币。<i>（可额外获得{0}枚！）</i>",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 63489,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 63435,
+    "health": 2,
+    "id": "BGS_082",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "展馆茶杯",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>战吼：</b>随机使三个不同类型的友方随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 93323,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 93321,
+    "health": 2,
+    "id": "BG23_357",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "心灵泥魔",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "选择一个饥饿的恶魔。",
+    "techLevel": 2,
+    "text": "<b>战吼：</b>选择一个友方恶魔，使其吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 60665,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 60626,
+    "health": 3,
+    "id": "BGS_038",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY",
+      "TAUNT"
+    ],
+    "name": "暮光使者",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使一条龙获得+2/+2。",
+    "techLevel": 2,
+    "text": "<b>嘲讽，战吼：</b>使一条友方的龙获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 62165,
+    "cardClass": "HUNTER",
+    "cost": 3,
+    "dbfId": 62162,
+    "health": 2,
+    "id": "BGS_075",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "暴怒的巨蜥",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在你使用一张<b>亡语</b>随从牌后，获得+1/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 95268,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 95267,
+    "health": 3,
+    "id": "BG25_011",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "死亡群居蛛魔",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>战吼：</b>在本局对战的剩余时间内，使你的亡灵获得+1攻击力<i>(无论它们在哪)</i>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 95262,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 95261,
+    "health": 1,
+    "id": "BG25_008",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "InvisibleDeathrattle"
+    ],
+    "name": "永恒骑士",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在本局对战中，每有一个永恒骑士死亡，便具有+1/+1<i>（无论本随从在哪）</i>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 64058,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 64056,
+    "health": 2,
+    "id": "BGS_120",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "派对元素",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在你使用一张元素牌后，随机使另一个友方元素获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 80760,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80742,
+    "health": 2,
+    "id": "BG23_004",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "深海钓客",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+3生命值和<b>嘲讽</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 97552,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 97551,
+    "health": 3,
+    "id": "BG25_040",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "烈火飞鱼",
+    "race": "DRAGON",
+    "races": [
+      "MURLOC",
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在你使用一张<b>战吼</b>随从牌后，获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 80765,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80747,
+    "health": 5,
+    "id": "BG23_009",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "熔岩潜伏者",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "每回合对此随从施放的第一张<b>塑造法术</b>的法术牌永久有效。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsNormalDbfId": 64300,
+    "battlegroundsPremiumDbfId": 64300,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 64296,
+    "health": 4,
+    "id": "BGS_127",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "熔融岩石",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>嘲讽</b>\n在你使用一张元素牌后，获得+1生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 62187,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 61049,
+    "health": 3,
+    "id": "BGS_049",
+    "isBattlegroundsPoolMinion": true,
+    "name": "白赚赌徒",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "出售该随从可以获得3枚铸币。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 97605,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 97604,
+    "health": 1,
+    "id": "BG24_715",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "耐心的侦查员",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "当你出售本随从时，<b>发现</b>一个等级1的随从。<i>（每回合都会升级！）</i>",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 80758,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80739,
+    "health": 2,
+    "id": "BG23_001",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "蜗牛骑兵",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>每回合一次：</b>在你施放一个法术后，获得+2生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 95281,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 95280,
+    "health": 2,
+    "id": "BG25_022",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "REBORN"
+    ],
+    "name": "血色骷髅",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>复生</b>。<b>亡语：</b>使一个友方亡灵获得+1/+2。",
+    "type": "MINION"
+  },
+  {
+    "artist": "Todd Harris",
+    "attack": 4,
+    "battlegroundsNormalDbfId": 95998,
+    "battlegroundsPremiumDbfId": 95998,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 95997,
+    "flavor": "被背，被背，被背哦哦！",
+    "health": 1,
+    "id": "BG_AV_309",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "被背小鬼",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "rarity": "COMMON",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>亡语：</b>召唤一个4/1的小鬼。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 70161,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70157,
+    "health": 4,
+    "id": "BG20_101",
+    "isBattlegroundsPoolMinion": true,
+    "name": "路霸野猪人",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "FRENZY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>暴怒：</b>获得一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 74974,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 72042,
+    "health": 3,
+    "id": "BG21_000",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "跳蛙骑士",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>亡语：</b>使一个友方野兽获得+1/+1以及此\n<b>亡语</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 72922,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 72059,
+    "health": 3,
+    "id": "BG21_006",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "躁动欺诈者",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>亡语：</b>使另一个友方随从获得本随从的生命值上限。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 70155,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70153,
+    "health": 3,
+    "id": "BG20_203",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "野猪预言者",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "<b>嘲讽</b>。在你使用一张野猪人后，获得一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 73546,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 72072,
+    "health": 5,
+    "id": "BG21_013",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "雏龙走私商",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "在一条友方的龙获得攻击力后，使其获得+1生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 61932,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 61930,
+    "health": 2,
+    "id": "BGS_071",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "偏折机器人",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>圣盾</b>\n在战斗阶段中，每当你召唤一个机械，便获得+2攻击力和<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 93385,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 93382,
+    "health": 4,
+    "id": "BG23_361",
+    "isBattlegroundsPoolMinion": true,
+    "name": "军团监工",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "鲍勃的酒馆中的随从获得+2/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 70172,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70171,
+    "health": 3,
+    "id": "BG20_103",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "刺背蛮兵",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "每个回合中第一张被用于该随从的<b>鲜血宝石</b>使其额外获得+3/+3。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 97116,
+    "cost": 2,
+    "dbfId": 97115,
+    "health": 4,
+    "id": "BG24_707",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "刺鬃废料铁匠",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在一个友方<b>嘲讽</b>随从死亡后，获得一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 62259,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 61048,
+    "health": 3,
+    "id": "BGS_048",
+    "isBattlegroundsPoolMinion": true,
+    "name": "南海勇夫",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "+1/+1。在本回合中你每购买过一个海盗，重复一次。",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>使一个友方海盗获得+1/+1。在本回合中你每购买过一个海盗，重复一次。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 76569,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 76566,
+    "elite": true,
+    "health": 4,
+    "id": "BG21_039",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "卡萨纳提尔",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "referencedTags": [
+      "IMMUNE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "你的其他恶魔获得+2攻击力。你的英雄获得<b>免疫</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 65665,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 65660,
+    "health": 3,
+    "id": "BGS_200",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "古神的卫士",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>亡语：</b>将一张铸币置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 80770,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80752,
+    "elite": true,
+    "health": 5,
+    "id": "BG23_014",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "复仇者帕什玛",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>复仇（3）：</b>获得一张你当前或更低等级的<b>塑造法术</b>的法术牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 93836,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 93835,
+    "elite": true,
+    "health": 4,
+    "id": "BG23_192",
+    "isBattlegroundsPoolMinion": true,
+    "name": "大副皮普",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "该随从仅需2个复制即可变为金色。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 95250,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 95249,
+    "health": 4,
+    "id": "BG25_002",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "宴会食尸鬼",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>复仇（1）：</b>使每个随从类型的各一个友方随从获得+3攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 62231,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 62230,
+    "health": 3,
+    "id": "BGS_078",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "巨大的金刚鹦鹉",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在该随从攻击后，触发另一个友方随从的<b>亡语</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95258,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 95257,
+    "health": 2,
+    "id": "BG25_006",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "巫妖医生",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>嘲讽</b>。在你的回合开始时，使你在上一场战斗中死亡的随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 65673,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 63622,
+    "health": 4,
+    "id": "BGS_110",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "帝国之手",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "每当一个友方<b>嘲讽</b>随从受到攻击时，使其永久获得+2攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 74932,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 74929,
+    "health": 4,
+    "id": "BG21_030",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "幼苗催生员",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>复仇（3）：</b>使相邻的随从永久获得+2/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsNormalDbfId": 70146,
+    "battlegroundsPremiumDbfId": 70146,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70144,
+    "health": 3,
+    "id": "BG20_201",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "扛旗野猪人",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在你的回合结束时，对相邻的随从使用一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 97958,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 97957,
+    "health": 4,
+    "id": "BG24_719",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "无面信徒",
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "变形成为高一级的随从。",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>将一个随从变形成为高一级的随从。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 73453,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 72062,
+    "elite": true,
+    "health": 4,
+    "id": "BG21_015",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "泰蕾苟萨",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "该随从可永久保留战斗阶段受到的你的额外效果。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 62739,
+    "cardClass": "ROGUE",
+    "cost": 4,
+    "dbfId": 62734,
+    "health": 5,
+    "id": "BGS_081",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "海上掠夺者",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "每当你使用一张海盗牌时，获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 80767,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 80749,
+    "health": 2,
+    "id": "BG23_011",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "滩头指挥官",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>塑造法术：</b>直到下个回合，每有一个友方纳迦，使一个随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 59661,
+    "cardClass": "WARLOCK",
+    "cost": 3,
+    "dbfId": 59660,
+    "health": 5,
+    "id": "BGS_002",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "灵魂杂耍者",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在一个友方恶魔死亡后，随机对一个敌方随从造成3点伤害。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 74898,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 72069,
+    "health": 3,
+    "id": "BG21_021",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "烟雾元素",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使一个元素获得等同于你的酒馆等级的属性值。",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>使一个友方元素获得等同于你的酒馆等级的属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 64055,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 64054,
+    "health": 1,
+    "id": "BGS_119",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "WINDFURY"
+    ],
+    "name": "爆裂飓风",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>圣盾，风怒</b>",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95010,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 95006,
+    "health": 2,
+    "id": "BG24_500",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "琥珀卫士",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>战斗开始时：</b>使另一条友方的龙获得+2/+2和<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 73011,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 72064,
+    "health": 2,
+    "id": "BG21_010",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "筋肉鱼人",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>每有一个其他友方鱼人，便获得+2/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 70181,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 70175,
+    "health": 3,
+    "id": "BG20_105",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "name": "荆棘召唤者",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>战吼，亡语：</b>获得一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 92421,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92397,
+    "health": 5,
+    "id": "BG24_003",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "虚空幼龙",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在你的回合结束时，使你的龙获得+1攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 97554,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 97553,
+    "health": 1,
+    "id": "BG25_041",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "邪能元素",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL",
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>在本局对战的剩余时间内，鲍勃的酒馆中的随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 63779,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 60558,
+    "health": 1,
+    "id": "BGS_034",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "REBORN"
+    ],
+    "name": "青铜守卫",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>圣盾，复生</b>",
+    "type": "MINION"
+  },
+  {
+    "artist": "Dan Brereton",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 59499,
+    "cardClass": "HUNTER",
+    "cost": 4,
+    "dbfId": 96778,
+    "flavor": "“是谁把狗放出来的？”他问。其实，这只是他的口头禅。",
+    "health": 3,
+    "id": "BG_DS1_070",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "驯兽师",
+    "rarity": "FREE",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使一个野兽获得+2/+2和嘲讽。",
+    "techLevel": 3,
+    "text": "<b>战吼：</b>使一个友方野兽获得+2/+2和<b>嘲讽</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 72830,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 72055,
+    "health": 4,
+    "id": "BG21_002",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "鸟类的伙伴",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>复仇（1）：</b>使你的野兽获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95256,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 95255,
+    "health": 5,
+    "id": "BG25_005",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "黏冻大肚怪",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "referencedTags": [
+      "REBORN"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "在一个友方随从<b>复生</b>后，获得+3/+3。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 73474,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 72066,
+    "health": 6,
+    "id": "BG21_007",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "不耐烦的末日预言者",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>复仇（4）：</b>随机将一张恶魔牌置入你的\n手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 80763,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 80745,
+    "health": 8,
+    "id": "BG23_007",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "乘波骑士",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "WINDFURY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2/+2和<b>风怒</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 70152,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 70151,
+    "health": 3,
+    "id": "BG20_202",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "亡灵侍僧",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使用两张<b>鲜血宝石</b>并偷取相邻随从的所有<b>鲜血宝石</b>。",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>对一个友方随从使用两张<b>鲜血宝石</b>并使其偷取相邻随从的所有<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 97536,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 97535,
+    "elite": true,
+    "health": 5,
+    "id": "BG25_032",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "佩吉·斯特迪伯",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在一张卡牌被置入你的手牌后，使另一个友方海盗获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 98682,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 98681,
+    "elite": true,
+    "health": 4,
+    "id": "BG25_104",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "克罗诺姆",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "当本随从在鲍勃的酒馆中时，会获得出售的随从的属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 97550,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 97549,
+    "elite": true,
+    "health": 4,
+    "id": "BG25_039",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "刺豚野猪",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "NAGA"
+    ],
+    "referencedTags": [
+      "POISONOUS"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在法术被用于该随从后，直到下个回合，获得<b>剧毒</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 70191,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 70184,
+    "health": 6,
+    "id": "BG20_207",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "劲爆二人组",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>嘲讽</b>\n在<b>鲜血宝石</b>被用于另一个野猪人后，获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 72825,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 72045,
+    "health": 3,
+    "id": "BG21_003",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "唤生响尾蛇",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "referencedTags": [
+      "REBORN"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使一只野兽获得复生。",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>使一只友方野兽获得<b>复生</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 76903,
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 76902,
+    "health": 4,
+    "id": "BG21_040",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "回收魔灵",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你使用一张元素牌后，你下一次<b>刷新</b>酒馆的消耗减少（1）枚铸币。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 93106,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 93099,
+    "elite": true,
+    "health": 5,
+    "id": "BG23_353",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "宝藏追寻者伊莉斯",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你<b>刷新</b>5次后，找到<b>黄金</b>猿！<i>（还剩5次！）</i>",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 63492,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 63487,
+    "health": 3,
+    "id": "BGS_083",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "展馆茶壶",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>随机使三个不同类型的友方随从获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 92441,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92411,
+    "health": 6,
+    "id": "BG24_023",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "戒卫石裔魔",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "获得+6生命值和<b>嘲讽</b>。",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>使一个随从获得+6生命值和<b>嘲讽</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 62194,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 61066,
+    "health": 4,
+    "id": "BGS_066",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "掘金者",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你的回合结束时，你每有一个金色友方随从，便获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 62257,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 61056,
+    "health": 6,
+    "id": "BGS_056",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "撕心狼队长",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "每当其他友方海盗攻击时，使其获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 95266,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 95265,
+    "health": 3,
+    "id": "BG25_010",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "断手被遗忘者",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "referencedTags": [
+      "REBORN"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>亡语：</b>召唤一只2/2并具有<b>复生</b>的手。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 80766,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 80748,
+    "health": 4,
+    "id": "BG23_010",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "日暮蛮兵",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你施放一个法术后，获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 95283,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 95282,
+    "health": 2,
+    "id": "BG25_023",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "REBORN",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "灵魂切分者",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>复生</b>。<b>战斗开始时：</b>使一个友方亡灵获得<b>复生</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 74938,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 72068,
+    "health": 5,
+    "id": "BG21_020",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "炫目的光耀之子",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>复仇（2）：</b>鲍勃的酒馆中的元素在本局对战的剩余时间内获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 96770,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 96703,
+    "health": 1,
+    "id": "BG25_046",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "熔岩鱼人",
+    "race": "MURLOC",
+    "races": [
+      "ELEMENTAL",
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你的回合结束时，获得+1/+1。在本回合中你每使用过一张随从牌，重复一次。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 73452,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 72073,
+    "health": 3,
+    "id": "BG21_014",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "珍稀增强幼龙",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>战斗开始时：</b>每有一条友方的龙，便使相邻的随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 94200,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 94199,
+    "elite": true,
+    "health": 6,
+    "id": "BG23_362",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "艾卓曼德斯",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "每当该随从攻击时，对目标及其相邻随从造成3点伤害。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 92440,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92410,
+    "elite": true,
+    "health": 5,
+    "id": "BG24_022",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "谋略大师伦德尔",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你的回合结束时，偷取鲍勃的酒馆中等级最高的随从。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95287,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 95286,
+    "health": 4,
+    "id": "BG25_016",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "TRIGGER_VISUAL",
+      "WINDFURY"
+    ],
+    "name": "辛多雷直射手",
+    "referencedTags": [
+      "REBORN",
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>风怒</b>，<b>圣盾</b>。每当该随从攻击时，移除目标的<b>复生</b>和<b>嘲讽</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 96174,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 96167,
+    "elite": true,
+    "health": 8,
+    "id": "BG25_309",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "达基萨斯将军",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>将一张2/1且可以使另一条龙获得+5攻击力的燃翼置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 64190,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 64189,
+    "health": 4,
+    "id": "BGS_126",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "野火元素",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在该随从攻击并消灭一个随从后，随机对一个相邻的随从造成超过目标生命值的伤害。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 95254,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 95253,
+    "health": 7,
+    "id": "BG25_004",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "附灵女妖",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "使一个亡灵获得+2/+7。",
+    "techLevel": 4,
+    "text": "<b>战吼：</b>使一个亡灵获得+2/+7。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 92435,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92405,
+    "health": 5,
+    "id": "BG24_017",
+    "isBattlegroundsPoolMinion": true,
+    "name": "随从滚球",
+    "race": "ALL",
+    "races": [
+      "ALL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "当你出售本随从时，随机使一个友方随从获得本随从的属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 70189,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 70188,
+    "health": 6,
+    "id": "BG20_106",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "震地者",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在<b>鲜血宝石</b>被用于该随从后，直到下个回合，使你的其他随从获得+2攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 66237,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 66227,
+    "health": 6,
+    "id": "BGS_204",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "鬼狱火",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "在你召唤一个恶魔后，便永久获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 80762,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80744,
+    "health": 4,
+    "id": "BG23_006",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "鳗缚弓箭手",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+8攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 64185,
+    "cardClass": "NEUTRAL",
+    "cost": 7,
+    "dbfId": 63626,
+    "elite": true,
+    "health": 4,
+    "id": "BGS_104",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "“厨房煞星”诺米",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在你使用一张元素牌后，鲍勃的酒馆中的元素在本局对战的剩余时间内获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 59711,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 59707,
+    "health": 2,
+    "id": "BGS_009",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "光牙执行者",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在你的回合结束时，随机使每个随从类型的各一个友方随从获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 70159,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 70158,
+    "health": 8,
+    "id": "BG20_204",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "FRENZY",
+      "WINDFURY"
+    ],
+    "name": "刺背骑士",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>风怒</b>，<b>圣盾</b>，<b>暴怒：</b>获得<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 59976,
+    "cardClass": "NEUTRAL",
+    "cost": 9,
+    "dbfId": 59935,
+    "health": 6,
+    "id": "BGS_012",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "坎格尔的学徒",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>亡语</b>：召唤本场战斗中最先死亡的两个友方机械。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 60669,
+    "cardClass": "NEUTRAL",
+    "cost": 7,
+    "dbfId": 60637,
+    "elite": true,
+    "health": 5,
+    "id": "BGS_043",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "姆诺兹多",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>战吼：</b>将你上一个对手的战队中的一个随从置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 59716,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 59714,
+    "health": 1,
+    "id": "BGS_010",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "安尼赫兰战场军官",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>战吼：</b>你的英雄每缺失一点生命值，便获得+1生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 80759,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80741,
+    "health": 7,
+    "id": "BG23_003",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "小动物照管员",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在你对一个随从施放<b>塑造法术</b>的法术后，使其获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 64076,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 63624,
+    "elite": true,
+    "health": 6,
+    "id": "BGS_100",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "小拉格",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在你使用一张元素牌后，使一个友方随从获得等同于该元素等级的属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 80768,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80750,
+    "health": 3,
+    "id": "BG23_012",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "已腐蚀的侍从",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>战斗开始时：</b>该随从的属性值翻倍。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 60396,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 60247,
+    "elite": true,
+    "health": 3,
+    "id": "BGS_030",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "name": "拜戈尔格国王",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>战吼，亡语：</b>使你的其他鱼人获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "artist": "Ralph Horsley",
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 97409,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 97408,
+    "elite": true,
+    "flavor": "整天和三个吵吵嚷嚷打打杀杀的男人们为伍，布劳缪克丝女士总是担心自己会老得很快。",
+    "health": 7,
+    "id": "BG25_354",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "提图斯·瑞文戴尔",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "你的<b>亡语</b>额外触发一次。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 73503,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 66618,
+    "health": 4,
+    "id": "BG20_401",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "机鱼圣者",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在另一个友方随从失去<b>圣盾</b>后，获得\n<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 97279,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 97270,
+    "elite": true,
+    "health": 7,
+    "id": "BG24_708",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "梵妮莎·范克里夫",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "每当该随从攻击时，使你的海盗永久获得+2/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 60038,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 60036,
+    "health": 5,
+    "id": "BGS_021",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "熊妈妈",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "每当你召唤一个野兽，使其获得+5/+5。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 75182,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 75180,
+    "health": 6,
+    "id": "BG21_036",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "现境大师",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>嘲讽</b>\n在一个友方元素获得属性值后，获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 92423,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 92398,
+    "elite": true,
+    "health": 4,
+    "id": "BG24_005",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "REBORN"
+    ],
+    "name": "罪奔者布兰契",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>复生</b>。该随从<b>复生</b>时会具有所有生命值和额外效果。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 90430,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 90425,
+    "elite": true,
+    "health": 2,
+    "id": "BG23_318",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "莽神火车王",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>亡语：</b>消灭击杀本随从的随从。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 92436,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92406,
+    "health": 7,
+    "id": "BG24_018",
+    "isBattlegroundsPoolMinion": true,
+    "name": "蓝壳始祖龟",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "如果你输掉了上一场战斗，出售该随从可以获得5枚铸币。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 95260,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 95259,
+    "elite": true,
+    "health": 3,
+    "id": "BG25_007",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "蛛魔之王阿努巴拉克",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>亡语：</b>在本局对战的剩余时间内，你的亡灵获得+2攻击力<i>(无论它们在哪)</i>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 72821,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 72060,
+    "health": 6,
+    "id": "BG21_004",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "贪食的乌祖尔",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>嘲讽</b>\n在你使用一张恶魔牌后，吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 97558,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 97557,
+    "health": 8,
+    "id": "BG25_043",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "赛博格幼龙",
+    "race": "DRAGON",
+    "races": [
+      "MECHANICAL",
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>圣盾</b>。你的<b>圣盾</b>随从获得+10攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 64079,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 64077,
+    "health": 4,
+    "id": "BGS_123",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "酒馆旋风",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>战吼：</b>随机将一张其他元素牌置入你的\n手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 80764,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80746,
+    "health": 6,
+    "id": "BG23_008",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "闪鳞纳迦",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>嘲讽</b>，<b>塑造法术：</b>直到下个回合，使一个随从获得<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 70164,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 70163,
+    "elite": true,
+    "health": 6,
+    "id": "BG20_302",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "阿格姆·棘咒",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "在<b>鲜血宝石</b>被用于该随从后，使每个随从类型的各一个友方随从获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 70177,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 70176,
+    "elite": true,
+    "health": 6,
+    "id": "BG20_205",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "阿迦玛甘，野猪之神",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 62224,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 61989,
+    "elite": true,
+    "health": 6,
+    "id": "BGS_072",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "霍格船长",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "每当你购买一个海盗，获得1枚铸币。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95275,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 95273,
+    "health": 4,
+    "id": "BG25_014",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "饥饿的憎恶",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>复仇（1)：</b>永久获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 62228,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 61047,
+    "elite": true,
+    "health": 7,
+    "id": "BGS_047",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "亡灵舰长伊丽扎",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "每当一个友方海盗攻击时，使所有友方随从获得+2/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 95277,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 95276,
+    "elite": true,
+    "health": 11,
+    "id": "BG25_020",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "亡语者姐妹",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "referencedTags": [
+      "REBORN"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在一个友方随从<b>复生</b>后，使你的亡灵永久获得+1/+3。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 92886,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92882,
+    "elite": true,
+    "health": 6,
+    "id": "BG23_190",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "光明使者乌瑟尔",
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "属性值变为15。",
+    "techLevel": 6,
+    "text": "<b>战吼：</b>\n将一个随从的攻击力和生命值变为15。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 70166,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 70165,
+    "elite": true,
+    "health": 4,
+    "id": "BG20_303",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "卡尔加",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你的回合结束时，对所有友方随从各使用一张<b>鲜血宝石</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 98868,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 98867,
+    "elite": true,
+    "health": 6,
+    "id": "BG25_050",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "REBORN"
+    ],
+    "name": "太阳巨人守护者",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>圣盾</b>，<b>复生</b>",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 60667,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 60630,
+    "elite": true,
+    "health": 12,
+    "id": "BGS_041",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "奥术守护者卡雷苟斯",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你使用一张<b>战吼</b>随从牌后，使你的龙获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 87086,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 87084,
+    "elite": true,
+    "health": 5,
+    "id": "BG22_403",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "小瞎眼",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你的回合结束时，左侧的鱼人触发其<b>战吼</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 59956,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 59955,
+    "elite": true,
+    "health": 4,
+    "id": "BGS_018",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "巨狼戈德林",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>亡语：</b>使你的野兽获得+5/+5。",
+    "type": "MINION"
+  },
+  {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 60041,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 60040,
+    "elite": true,
+    "health": 10,
+    "id": "BGS_022",
+    "isBattlegroundsPoolMinion": true,
+    "name": "扎普·斯里维克",
+    "referencedTags": [
+      "WINDFURY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>风怒</b>\n该随从总会攻击攻击力最低的敌方随从。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 80774,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 80756,
+    "health": 7,
+    "id": "BG23_018",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "暗视长者",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你花掉5枚铸币后，对四个友方野猪人各使用一张<b>鲜血宝石</b>。<i>（还剩5枚！）</i>",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95471,
+    "cost": 6,
+    "dbfId": 95469,
+    "elite": true,
+    "health": 15,
+    "id": "BG25_807",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "机械加拉克苏斯",
+    "race": "DEMON",
+    "races": [
+      "MECHANICAL",
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>战吼：</b>随机将一张机械-恶魔牌置入你的手牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 73014,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 72391,
+    "health": 5,
+    "id": "BG21_025",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "欧米茄破坏者",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>亡语：</b>召唤五个1/1的微型机器人。每有一个放不下的机器人，便使你的机械获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 95264,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 95263,
+    "health": 1,
+    "id": "BG25_009",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "永恒召唤者",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>亡语：</b>召唤2个永恒骑士。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 73009,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 72044,
+    "health": 5,
+    "id": "BG21_011",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "海鲜投喂手",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>战吼：</b>使一个鱼人变成金色。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 64064,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 64062,
+    "health": 5,
+    "id": "BGS_121",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "温和的灯神",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>嘲讽</b>，<b>亡语：</b>随机将另一个元素置入你的手牌，并召唤一个它的复制。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 75141,
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 72389,
+    "health": 7,
+    "id": "BG21_024",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "滑油机器人",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在一个友方随从失去<b>圣盾</b>后，使其永久获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 80769,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 80751,
+    "elite": true,
+    "health": 8,
+    "id": "BG23_013",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "潮汐主母阿茜萨",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你施放一个法术后，使三个友方纳迦获得+1/+1。",
+    "type": "MINION"
+  },
+  {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 64085,
+    "cardClass": "NEUTRAL",
+    "cost": 8,
+    "dbfId": 64081,
+    "elite": true,
+    "health": 8,
+    "id": "BGS_124",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "炎魔副官加尔",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>嘲讽</b>\n在你使用一张元素牌后，你每有一个元素，便获得+1生命值。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 80771,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 80753,
+    "elite": true,
+    "health": 7,
+    "id": "BG23_015",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "照看者奥戈佐亚",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>塑造法术：发现</b>一张纳迦牌。",
+    "type": "MINION"
+  },
+  {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 63780,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 60629,
+    "elite": true,
+    "health": 4,
+    "id": "BGS_040",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "红衣纳迪娜",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>亡语：</b>使你的龙获得<b>圣盾</b>。",
+    "type": "MINION"
+  },
+  {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 97586,
+    "cost": 0,
+    "dbfId": 97490,
+    "elite": true,
+    "health": 6,
+    "id": "BG24_712",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "自行堡垒",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你的回合结束时，使4个友方<b>嘲讽</b>随从获得+4/+4。",
+    "type": "MINION"
+  },
+  {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 92438,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92408,
+    "elite": true,
+    "health": 6,
+    "id": "BG24_020",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "茶水大师西塔尔",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你使用没有随从类型的随从牌后，使3个不同类型的友方随从获得+2/+2。",
+    "type": "MINION"
+  },
+  {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 86994,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 86783,
+    "health": 5,
+    "id": "BG22_402",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "POISONOUS",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "螳螂妖女皇",
+    "referencedTags": [
+      "DIVINE_SHIELD",
+      "TAUNT",
+      "WINDFURY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>剧毒</b>。<b>战斗开始时：</b>你每有一个随从类型，便从+5/+5，<b>风怒</b>，<b>圣盾</b>或<b>嘲讽</b>中获得一项。",
+    "type": "MINION"
+  },
+  {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 97556,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 97555,
+    "health": 7,
+    "id": "BG25_042",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "邪能践踏者",
+    "race": "DEMON",
+    "races": [
+      "DEMON",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在战斗中，在你召唤一个随从后，使你的所有随从获得+3攻击力。",
+    "type": "MINION"
+  },
+  {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 96868,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 96865,
+    "elite": true,
+    "health": 9,
+    "id": "BG25_044",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "金枪格蕾塔",
+    "race": "NAGA",
+    "races": [
+      "NAGA",
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>塑造法术：</b>直到下回合，使一个不同的友方海盗或纳迦变为金色。",
+    "type": "MINION"
+  },
+  {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 58424,
+    "cardClass": "PRIEST",
+    "cost": 6,
+    "dbfId": 59687,
+    "health": 7,
+    "id": "BGS_008",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "阴森巨蟒",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>亡语：</b>随机召唤\n两个<b>亡语</b>随从。",
+    "type": "MINION"
+  },
+  {
+    "attack": 9,
+    "battlegroundsPremiumDbfId": 72824,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 72067,
+    "health": 5,
+    "id": "BG21_005",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "饥饿的魔蝠",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "在你的回合结束时，每个友方恶魔吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "type": "MINION"
+  }
+]

@@ -1,0 +1,2583 @@
+[
+  {
+    "id": "BGS_055",
+    "dbfId": 61055,
+    "name": "Deck Swabbie",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "<b>Battlecry:</b> Reduce the Cost of upgrading Bob's\nTavern by (1).",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_055.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_055.jpg"
+  },
+  {
+    "id": "BG24_300",
+    "dbfId": 97594,
+    "name": "Dozy Whelp",
+    "tier": 1,
+    "attack": 0,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b><b>Taunt</b>.</b> Whenever this is\nattacked, gain +1 Attack\npermanently.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_300.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_300.jpg"
+  },
+  {
+    "id": "BG21_027",
+    "dbfId": 74659,
+    "name": "Evolving Chromawing",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]After you upgrade your\nTavern Tier, gain +1 Attack\n  for each friendly Dragon.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_027.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_027.jpg"
+  },
+  {
+    "id": "BG21_029",
+    "dbfId": 74910,
+    "name": "Icky Imp",
+    "tier": 1,
+    "attack": 1,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>Deathrattle:</b> Summon two 1/1 Imps.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_029.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_029.jpg"
+  },
+  {
+    "id": "BG23_000",
+    "dbfId": 80738,
+    "name": "Mini-Myrmidon",
+    "tier": 1,
+    "attack": 1,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Spellcraft:</b> Give a minion +2 Attack until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_000.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_000.jpg"
+  },
+  {
+    "id": "BG24_009",
+    "dbfId": 92400,
+    "name": "Picky Eater",
+    "tier": 1,
+    "attack": 1,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]<b>Battlecry:</b> Consume a\nrandom minion in Bob's\nTavern to gain its stats.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_009.jpg"
+  },
+  {
+    "id": "BG21_022",
+    "dbfId": 72387,
+    "name": "Pupbot",
+    "tier": 1,
+    "attack": 2,
+    "health": 1,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "<b>Divine Shield</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_022.jpg"
+  },
+  {
+    "id": "BG20_100",
+    "dbfId": 70143,
+    "name": "Razorfen Geomancer",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>Battlecry:</b> Get a\n<b>Blood Gem</b>.",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_100.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_100.jpg"
+  },
+  {
+    "id": "BGS_019",
+    "dbfId": 59968,
+    "name": "Red Whelp",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b>Start of Combat:</b> Deal\n1 damage per friendly\nDragon to one random\nenemy minion.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_019.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_019.jpg"
+  },
+  {
+    "id": "BGS_116",
+    "dbfId": 64042,
+    "name": "Refreshing Anomaly",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "[x]<b>Battlecry:</b> Your next\n<b>Refresh</b> costs (0).",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_116.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_116.jpg"
+  },
+  {
+    "id": "BG25_001",
+    "dbfId": 95246,
+    "name": "Risen Rider",
+    "tier": 1,
+    "attack": 2,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Taunt</b>\n<b>Reborn</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_001.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_001.jpg"
+  },
+  {
+    "id": "BG25_013",
+    "dbfId": 95271,
+    "name": "Rot Hide Gnoll",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "Has +1 Attack for each friendly minion that died this combat.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_013.jpg"
+  },
+  {
+    "id": "BGS_061",
+    "dbfId": 61061,
+    "name": "Scallywag",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "<b>Deathrattle:</b> Summon a 1/1 Pirate. It attacks immediately.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_061.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_061.jpg"
+  },
+  {
+    "id": "BGS_115",
+    "dbfId": 64038,
+    "name": "Sellemental",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "[x]When you sell this,\nadd a 2/2 Elemental\nto your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_115.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_115.jpg"
+  },
+  {
+    "id": "BG23_002",
+    "dbfId": 80740,
+    "name": "Shell Collector",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Battlecry:</b> Add a Gold Coin to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_002.jpg"
+  },
+  {
+    "id": "BG20_301",
+    "dbfId": 70147,
+    "name": "Sun-Bacon Relaxer",
+    "tier": 1,
+    "attack": 1,
+    "health": 2,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "When you sell this,\nget 2 <b>Blood Gems</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_301.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_301.jpg"
+  },
+  {
+    "id": "BG22_401",
+    "dbfId": 86779,
+    "name": "Swampstriker",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "After you summon a Murloc, gain +1 Attack.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG22_401.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_401.jpg"
+  },
+  {
+    "id": "BG23_352",
+    "dbfId": 92871,
+    "name": "Tavern Tipper",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "[x]If you have any unspent\nGold at the end of\n  your turn, gain +1/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_352.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_352.jpg"
+  },
+  {
+    "id": "BG25_045",
+    "dbfId": 96774,
+    "name": "Thorncaptain",
+    "tier": 1,
+    "attack": 4,
+    "health": 1,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "PIRATE"
+    ],
+    "text": "After a card is added to your hand, gain +1 Health until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_045.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_045.jpg"
+  },
+  {
+    "id": "BGS_004",
+    "dbfId": 59670,
+    "name": "Wrath Weaver",
+    "tier": 1,
+    "attack": 1,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "After you play a Demon, deal 1 damage to your hero and gain +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_004.jpg"
+  },
+  {
+    "id": "BG25_040",
+    "dbfId": 97551,
+    "name": "Blazing Skyfin",
+    "tier": 2,
+    "attack": 1,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "MURLOC",
+      "DRAGON"
+    ],
+    "text": "After you play a <b>Battlecry</b> minion, gain +1/+1.",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_040.jpg"
+  },
+  {
+    "id": "BG25_033",
+    "dbfId": 97537,
+    "name": "Corpse Refiner",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "PIRATE"
+    ],
+    "text": "[x]<b>Avenge (4):</b> This minion\nsells for 1 more Gold.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_033.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_033.jpg"
+  },
+  {
+    "id": "BG23_004",
+    "dbfId": 80742,
+    "name": "Deep-Sea Angler",
+    "tier": 2,
+    "attack": 2,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]<b>Spellcraft:</b> Give a minion\n+3 Health and <b>Taunt</b>\nuntil next turn.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_004.jpg"
+  },
+  {
+    "id": "BG25_008",
+    "dbfId": 95261,
+    "name": "Eternal Knight",
+    "tier": 2,
+    "attack": 4,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "[x]Has +1/+1 for each friendly\nEternal Knight that died this\n  game <i>(wherever this is)</i>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_008.jpg"
+  },
+  {
+    "id": "BGS_049",
+    "dbfId": 61049,
+    "name": "Freedealing Gambler",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "This minion sells for\n3 Gold.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_049.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_049.jpg"
+  },
+  {
+    "id": "BG21_006",
+    "dbfId": 72059,
+    "name": "Impulsive Trickster",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]<b>Deathrattle:</b> Give this\nminion's maximum Health\n  to another friendly minion. ",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_006.jpg"
+  },
+  {
+    "id": "BG23_009",
+    "dbfId": 80747,
+    "name": "Lava Lurker",
+    "tier": 2,
+    "attack": 2,
+    "health": 5,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]The first <b>Spellcraft</b> spell\ncast on this each turn\nis permanent.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_009.jpg"
+  },
+  {
+    "id": "BG21_000",
+    "dbfId": 72042,
+    "name": "Leapfrogger",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>Deathrattle:</b> Give a friendly Beast +1/+1 and this <b>Deathrattle</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_000.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_000.jpg"
+  },
+  {
+    "id": "BGS_082",
+    "dbfId": 63435,
+    "name": "Menagerie Mug",
+    "tier": 2,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Battlecry:</b> Give 3 random\nfriendly minions of different\nminion types +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_082.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_082.jpg"
+  },
+  {
+    "id": "BG23_357",
+    "dbfId": 93321,
+    "name": "Mind Muck",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]<b>Battlecry:</b> Choose a friendly\nDemon. It consumes a\nminion in Bob's Tavern\nto gain its stats.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_357.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_357.jpg"
+  },
+  {
+    "id": "BGS_127",
+    "dbfId": 64296,
+    "name": "Molten Rock",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Taunt</b>. After you play an Elemental, gain +1 Health.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_127.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_127.jpg"
+  },
+  {
+    "id": "BG25_011",
+    "dbfId": 95267,
+    "name": "Nerubian Deathswarmer",
+    "tier": 2,
+    "attack": 1,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "[x]<b>Battlecry:</b> Give your\nUndead +1 Attack for\nthe rest of the game\n<i>(wherever they are)</i>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_011.jpg"
+  },
+  {
+    "id": "BGS_120",
+    "dbfId": 64056,
+    "name": "Party Elemental",
+    "tier": 2,
+    "attack": 4,
+    "health": 2,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "After you play an Elemental, give another random friendly Elemental +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_120.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_120.jpg"
+  },
+  {
+    "id": "BG24_715",
+    "dbfId": 97604,
+    "name": "Patient Scout",
+    "tier": 2,
+    "attack": 1,
+    "health": 1,
+    "race": null,
+    "races": [],
+    "text": "[x]When you sell this,\n<b>Discover</b> a Tier 1 minion.\n<i>(Upgrades each turn!)</i>",
+    "tags": [
+      "DISCOVER"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_715.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_715.jpg"
+  },
+  {
+    "id": "BG_AV_309",
+    "dbfId": 95997,
+    "name": "Piggyback Imp",
+    "tier": 2,
+    "attack": 4,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>Deathrattle:</b> Summon a 4/1 Imp.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG_AV_309.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG_AV_309.jpg"
+  },
+  {
+    "id": "BG20_203",
+    "dbfId": 70153,
+    "name": "Prophet of the Boar",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "<b>Taunt</b>\nAfter you play a Quilboar, get a <b>Blood Gem</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_203.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_203.jpg"
+  },
+  {
+    "id": "BGS_075",
+    "dbfId": 62162,
+    "name": "Rabid Saurolisk",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "After you play a minion with <b>Deathrattle</b>, gain +1/+2.",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_075.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_075.jpg"
+  },
+  {
+    "id": "BG20_101",
+    "dbfId": 70157,
+    "name": "Roadboar",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>Frenzy:</b> Get a <b>Blood Gem</b>.",
+    "tags": [
+      "FRENZY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_101.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_101.jpg"
+  },
+  {
+    "id": "BG25_022",
+    "dbfId": 95280,
+    "name": "Scarlet Skull",
+    "tier": 2,
+    "attack": 1,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Reborn</b>\n<b>Deathrattle:</b> Give a friendly Undead +1/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_022.jpg"
+  },
+  {
+    "id": "BG19_010",
+    "dbfId": 70790,
+    "name": "Sewer Rat",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>Deathrattle:</b> Summon a 2/3 Turtle with <b>Taunt</b>.",
+    "tags": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG19_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG19_010.jpg"
+  },
+  {
+    "id": "BG23_001",
+    "dbfId": 80739,
+    "name": "Snail Cavalry",
+    "tier": 2,
+    "attack": 4,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]<b>Once per Turn:</b>\nAfter you cast a spell,\ngain +2 Health.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_001.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_001.jpg"
+  },
+  {
+    "id": "BG22_202",
+    "dbfId": 87060,
+    "name": "Tad",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "When you sell this,\nadd another random\nMurloc to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG22_202.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_202.jpg"
+  },
+  {
+    "id": "BG20_102",
+    "dbfId": 70162,
+    "name": "Tough Tusk",
+    "tier": 2,
+    "attack": 5,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "After a <b>Blood Gem</b> is played on this, gain <b>Divine Shield</b> until next turn.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_102.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_102.jpg"
+  },
+  {
+    "id": "BGS_038",
+    "dbfId": 60626,
+    "name": "Twilight Emissary",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Give a friendly Dragon +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_038.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_038.jpg"
+  },
+  {
+    "id": "BG21_013",
+    "dbfId": 72072,
+    "name": "Whelp Smuggler",
+    "tier": 2,
+    "attack": 2,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "After a friendly Dragon gains Attack, give it +1 Health.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_013.jpg"
+  },
+  {
+    "id": "BG24_500",
+    "dbfId": 95006,
+    "name": "Amber Guardian",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b>Start of Combat:</b> Give\nanother friendly Dragon\n+2/+2 and <b>Divine Shield</b>.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_500.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_500.jpg"
+  },
+  {
+    "id": "BGS_110",
+    "dbfId": 63622,
+    "name": "Arm of the Empire",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked,\ngive it +2 Attack\npermanently.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_110.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_110.jpg"
+  },
+  {
+    "id": "BG20_201",
+    "dbfId": 70144,
+    "name": "Bannerboar",
+    "tier": 3,
+    "attack": 1,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "At the end of your turn, play a <b>Blood Gem</b> on adjacent minions.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_201.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_201.jpg"
+  },
+  {
+    "id": "BG21_002",
+    "dbfId": 72055,
+    "name": "Bird Buddy",
+    "tier": 3,
+    "attack": 2,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>Avenge (1):</b> Give your Beasts +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_002.jpg"
+  },
+  {
+    "id": "BG20_103",
+    "dbfId": 70171,
+    "name": "Bristleback Brute",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "The first <b>Blood Gem</b> played on this each turn gives an extra +3/+3.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_103.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_103.jpg"
+  },
+  {
+    "id": "BG24_707",
+    "dbfId": 97115,
+    "name": "Bristlemane Scrapsmith",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "[x]After a friendly <b>Taunt</b>\nminion dies,\nget a <b>Blood Gem</b>.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_707.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_707.jpg"
+  },
+  {
+    "id": "BGS_034",
+    "dbfId": 60558,
+    "name": "Bronze Warden",
+    "tier": 3,
+    "attack": 2,
+    "health": 1,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>Divine Shield</b>\n<b>Reborn</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_034.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_034.jpg"
+  },
+  {
+    "id": "BG21_030",
+    "dbfId": 74929,
+    "name": "Budding Greenthumb",
+    "tier": 3,
+    "attack": 1,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>Avenge (3):</b> Give\nadjacent minions\n+2/+1 permanently.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_030.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_030.jpg"
+  },
+  {
+    "id": "BGS_119",
+    "dbfId": 64054,
+    "name": "Crackling Cyclone",
+    "tier": 3,
+    "attack": 4,
+    "health": 1,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Divine Shield</b>\n<b>Windfury</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_119.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_119.jpg"
+  },
+  {
+    "id": "BGS_071",
+    "dbfId": 61930,
+    "name": "Deflect-o-Bot",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "[x]<b>Divine Shield</b>\nWhenever you summon a Mech\nduring combat, gain +2 Attack\nand <b>Divine Shield</b>.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_071.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_071.jpg"
+  },
+  {
+    "id": "BG24_719",
+    "dbfId": 97957,
+    "name": "Faceless Disciple",
+    "tier": 3,
+    "attack": 6,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Battlecry:</b> Transform a\nminion into one from\na Tavern Tier higher.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_719.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_719.jpg"
+  },
+  {
+    "id": "BG25_041",
+    "dbfId": 97553,
+    "name": "Felemental",
+    "tier": 3,
+    "attack": 3,
+    "health": 1,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL",
+      "DEMON"
+    ],
+    "text": "[x]<b>Battlecry:</b> Minions in\nBob's Tavern have +1/+1\n  for the rest of the game.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_041.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_041.jpg"
+  },
+  {
+    "id": "BG23_192",
+    "dbfId": 93835,
+    "name": "First Mate Pip",
+    "tier": 3,
+    "attack": 5,
+    "health": 4,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "You only need 2 copies of this minion to make it Golden.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_192.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_192.jpg"
+  },
+  {
+    "id": "BG25_002",
+    "dbfId": 95249,
+    "name": "Ghoul of the Feast",
+    "tier": 3,
+    "attack": 2,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Avenge (1):</b> Give a friendly minion of each minion type +3 Attack.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_002.jpg"
+  },
+  {
+    "id": "BG_DS1_070",
+    "dbfId": 96778,
+    "name": "Houndmaster",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "<b>Battlecry:</b> Give a friendly Beast +2/+2 and <b>Taunt</b>.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG_DS1_070.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG_DS1_070.jpg"
+  },
+  {
+    "id": "BG25_005",
+    "dbfId": 95255,
+    "name": "Jelly Belly",
+    "tier": 3,
+    "attack": 3,
+    "health": 5,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "After a friendly minion is <b>Reborn</b>, gain +3/+3.",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_005.jpg"
+  },
+  {
+    "id": "BG21_039",
+    "dbfId": 76566,
+    "name": "Kathra'natir",
+    "tier": 3,
+    "attack": 5,
+    "health": 4,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]Your other Demons\nhave +2 Attack.\nYour hero is <b>Immune</b>.",
+    "tags": [
+      "IMMUNE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_039.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_039.jpg"
+  },
+  {
+    "id": "BG23_361",
+    "dbfId": 93382,
+    "name": "Legion Overseer",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "Minions in Bob's Tavern have +2/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_361.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_361.jpg"
+  },
+  {
+    "id": "BG25_006",
+    "dbfId": 95257,
+    "name": "Lich Doctor",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "[x]<b>Taunt</b>. At the start of your\nturn, give your minions that\n died last combat +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_006.jpg"
+  },
+  {
+    "id": "BGS_078",
+    "dbfId": 62230,
+    "name": "Monstrous Macaw",
+    "tier": 3,
+    "attack": 5,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "[x]After this attacks,\ntrigger another friendly\nminion's <b>Deathrattle</b>.",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_078.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_078.jpg"
+  },
+  {
+    "id": "BG24_003",
+    "dbfId": 92397,
+    "name": "Nether Drake",
+    "tier": 3,
+    "attack": 1,
+    "health": 5,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "At the end of your turn, give your Dragons +1 Attack.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_003.jpg"
+  },
+  {
+    "id": "BG23_014",
+    "dbfId": 80752,
+    "name": "Pashmar the Vengeful",
+    "tier": 3,
+    "attack": 4,
+    "health": 5,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]<b>Avenge (3):</b> Get a\n<b>Spellcraft</b> spell\nof your Tier or lower.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_014.jpg"
+  },
+  {
+    "id": "BGS_081",
+    "dbfId": 62734,
+    "name": "Salty Looter",
+    "tier": 3,
+    "attack": 4,
+    "health": 5,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "Whenever you play a Pirate, gain +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_081.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_081.jpg"
+  },
+  {
+    "id": "BG23_011",
+    "dbfId": 80749,
+    "name": "Shoal Commander",
+    "tier": 3,
+    "attack": 2,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]<b>Spellcraft:</b> Give a minion\n+1/+1 for each friendly\nNaga until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_011.jpg"
+  },
+  {
+    "id": "BG21_021",
+    "dbfId": 72069,
+    "name": "Smogger",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Battlecry:</b> Give a friendly Elemental stats equal to your Tavern Tier.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_021.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_021.jpg"
+  },
+  {
+    "id": "BGS_002",
+    "dbfId": 59660,
+    "name": "Soul Juggler",
+    "tier": 3,
+    "attack": 3,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "After a friendly Demon dies, deal 3 damage to a random enemy minion.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_002.jpg"
+  },
+  {
+    "id": "BGS_048",
+    "dbfId": 61048,
+    "name": "Southsea Strongarm",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "[x]<b>Battlecry:</b> Give a friendly\nPirate +1/+1. Repeat for\neach Pirate you bought\nthis turn.",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_048.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_048.jpg"
+  },
+  {
+    "id": "BG21_010",
+    "dbfId": 72064,
+    "name": "Swolefin",
+    "tier": 3,
+    "attack": 4,
+    "health": 2,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "[x]<b>Battlecry:</b> Gain +2/+1 for\neach other friendly Murloc.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_010.jpg"
+  },
+  {
+    "id": "BG21_015",
+    "dbfId": 72062,
+    "name": "Tarecgosa",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "This permanently keeps your enchantments from combat.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_015.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_015.jpg"
+  },
+  {
+    "id": "BG20_105",
+    "dbfId": 70175,
+    "name": "Thorncaller",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>Battlecry and Deathrattle:</b> Get a <b>Blood Gem</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_105.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_105.jpg"
+  },
+  {
+    "id": "BGS_200",
+    "dbfId": 65660,
+    "name": "Warden of Old",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Deathrattle:</b> Add a Gold Coin to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_200.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_200.jpg"
+  },
+  {
+    "id": "BG23_362",
+    "dbfId": 94199,
+    "name": "Atramedes",
+    "tier": 4,
+    "attack": 3,
+    "health": 6,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]Whenever this attacks,\ndeal 3 damage to the\n  target and its neighbors.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_362.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_362.jpg"
+  },
+  {
+    "id": "BG24_017",
+    "dbfId": 92405,
+    "name": "Ball of Minions",
+    "tier": 4,
+    "attack": 5,
+    "health": 5,
+    "race": "ALL",
+    "races": [
+      "ALL"
+    ],
+    "text": "[x]When you sell this,\ngive its stats to a random\nfriendly minion.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_017.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_017.jpg"
+  },
+  {
+    "id": "BGS_204",
+    "dbfId": 66227,
+    "name": "Bigfernal",
+    "tier": 4,
+    "attack": 6,
+    "health": 6,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "After you summon a Demon, gain +1/+1 permanently.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_204.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_204.jpg"
+  },
+  {
+    "id": "BG25_104",
+    "dbfId": 98681,
+    "name": "Chronormu",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "While this is in Bob's Tavern, gain the stats of any minions sold.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_104.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_104.jpg"
+  },
+  {
+    "id": "BG21_020",
+    "dbfId": 72068,
+    "name": "Dazzling Lightspawn",
+    "tier": 4,
+    "attack": 2,
+    "health": 5,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "[x]<b>Avenge (2):</b> Elementals in\nBob's Tavern have +1/+1\n  for the rest of the game.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_020.jpg"
+  },
+  {
+    "id": "BG20_207",
+    "dbfId": 70184,
+    "name": "Dynamic Duo",
+    "tier": 4,
+    "attack": 5,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "[x]<b><b>Taunt</b>.</b> After a <b>Blood Gem</b>\nis played on another\nQuilboar, gain +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_207.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_207.jpg"
+  },
+  {
+    "id": "BG23_006",
+    "dbfId": 80744,
+    "name": "Eelbound Archer",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Spellcraft:</b> Give a minion +8 Attack until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_006.jpg"
+  },
+  {
+    "id": "BG23_010",
+    "dbfId": 80748,
+    "name": "Eventide Brute",
+    "tier": 4,
+    "attack": 5,
+    "health": 4,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]After you cast a spell,\ngain +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_010.jpg"
+  },
+  {
+    "id": "BG25_309",
+    "dbfId": 96167,
+    "name": "General Drakkisath",
+    "tier": 4,
+    "attack": 2,
+    "health": 8,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b>Battlecry:</b> Add a 2/1\nSmolderwing to your hand\nthat gives another Dragon\n+5 Attack.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_309.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_309.jpg"
+  },
+  {
+    "id": "BGS_066",
+    "dbfId": 61066,
+    "name": "Goldgrubber",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "At the end of your turn, gain +2/+2 for each friendly Golden minion.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_066.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_066.jpg"
+  },
+  {
+    "id": "BG20_106",
+    "dbfId": 70188,
+    "name": "Groundshaker",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "After a <b>Blood Gem</b> is played on this, give your other minions +2 Attack until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_106.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_106.jpg"
+  },
+  {
+    "id": "BG25_010",
+    "dbfId": 95265,
+    "name": "Handless Forsaken",
+    "tier": 4,
+    "attack": 2,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Deathrattle:</b> Summon a 2/2 Hand with <b>Reborn</b>.",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_010.jpg"
+  },
+  {
+    "id": "BG21_007",
+    "dbfId": 72066,
+    "name": "Impatient Doomsayer",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>Avenge (4):</b> Add a random Demon to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_007.jpg"
+  },
+  {
+    "id": "BG25_046",
+    "dbfId": 96703,
+    "name": "Magmaloc",
+    "tier": 4,
+    "attack": 1,
+    "health": 1,
+    "race": "MURLOC",
+    "races": [
+      "ELEMENTAL",
+      "MURLOC"
+    ],
+    "text": "[x]At the end of your turn,\ngain +1/+1. Repeat for\neach minion you played\nthis turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_046.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_046.jpg"
+  },
+  {
+    "id": "BGS_083",
+    "dbfId": 63487,
+    "name": "Menagerie Jug",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Battlecry:</b> Give 3 random\nfriendly minions of different\nminion types +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_083.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_083.jpg"
+  },
+  {
+    "id": "BG20_202",
+    "dbfId": 70151,
+    "name": "Necrolyte",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "[x]<b>Battlecry:</b> Play 2 <b>Blood\nGems</b> on a friendly minion.\nIt steals all <b>Blood Gems</b>\nfrom its neighbors.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_202.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_202.jpg"
+  },
+  {
+    "id": "BG25_032",
+    "dbfId": 97535,
+    "name": "Peggy Sturdybone",
+    "tier": 4,
+    "attack": 6,
+    "health": 5,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "After a card is added to your hand, give another friendly Pirate +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_032.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_032.jpg"
+  },
+  {
+    "id": "BG25_004",
+    "dbfId": 95253,
+    "name": "Possessive Banshee",
+    "tier": 4,
+    "attack": 2,
+    "health": 7,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Battlecry:</b> Give an Undead +2/+7.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_004.jpg"
+  },
+  {
+    "id": "BG21_014",
+    "dbfId": 72073,
+    "name": "Prized Promo-Drake",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b>Start of Combat:</b> Give\nadjacent minions +1/+1\n  for each friendly Dragon.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_014.jpg"
+  },
+  {
+    "id": "BG25_039",
+    "dbfId": 97549,
+    "name": "Pufferquil",
+    "tier": 4,
+    "attack": 2,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "NAGA"
+    ],
+    "text": "After a spell is played on this, gain <b>Poisonous</b>\nuntil next turn.",
+    "tags": [
+      "POISONOUS"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_039.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_039.jpg"
+  },
+  {
+    "id": "BG21_003",
+    "dbfId": 72045,
+    "name": "Reanimating Rattler",
+    "tier": 4,
+    "attack": 5,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>Battlecry:</b> Give a friendly Beast <b>Reborn</b>.",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_003.jpg"
+  },
+  {
+    "id": "BG21_040",
+    "dbfId": 76902,
+    "name": "Recycling Wraith",
+    "tier": 4,
+    "attack": 5,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "[x]After you play an\nElemental, your next\n<b>Refresh</b> costs (1) less.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_040.jpg"
+  },
+  {
+    "id": "BG24_022",
+    "dbfId": 92410,
+    "name": "Rendle the Mistermind",
+    "tier": 4,
+    "attack": 4,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "At the end of your turn, steal the highest Tier minion from Bob's Tavern.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_022.jpg"
+  },
+  {
+    "id": "BGS_056",
+    "dbfId": 61056,
+    "name": "Ripsnarl Captain",
+    "tier": 4,
+    "attack": 4,
+    "health": 6,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "Whenever another friendly Pirate attacks, give it +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_056.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_056.jpg"
+  },
+  {
+    "id": "BG25_016",
+    "dbfId": 95286,
+    "name": "Sin'dorei Straight Shot",
+    "tier": 4,
+    "attack": 3,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Windfury</b>. <b>Divine Shield</b>.\nWhenever this attacks,\nremove <b>Reborn</b> and <b>Taunt</b>\nfrom the target.",
+    "tags": [
+      "REBORN",
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_016.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_016.jpg"
+  },
+  {
+    "id": "BG25_023",
+    "dbfId": 95282,
+    "name": "Soulsplitter",
+    "tier": 4,
+    "attack": 4,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "[x]<b>Reborn</b>\n<b>Start of Combat:</b> Give a\n   friendly Undead <b>Reborn</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_023.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_023.jpg"
+  },
+  {
+    "id": "BG23_353",
+    "dbfId": 93099,
+    "name": "Treasure-Seeker Elise",
+    "tier": 4,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "After you <b>Refresh</b> 5 times, find the <b>Golden</b> Monkey! <i>(5 left!)</i>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_353.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_353.jpg"
+  },
+  {
+    "id": "BG24_023",
+    "dbfId": 92411,
+    "name": "Vigilant Stoneborn",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Battlecry:</b> Give a minion\n+6 Health and <b>Taunt</b>.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_023.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_023.jpg"
+  },
+  {
+    "id": "BG23_007",
+    "dbfId": 80745,
+    "name": "Waverider",
+    "tier": 4,
+    "attack": 2,
+    "health": 8,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]<b>Spellcraft:</b> Give a minion\n+2/+2 and <b>Windfury</b>\nuntil next turn.",
+    "tags": [
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_007.jpg"
+  },
+  {
+    "id": "BGS_126",
+    "dbfId": 64189,
+    "name": "Wildfire Elemental",
+    "tier": 4,
+    "attack": 7,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "After this attacks and kills\na minion, deal excess damage to a random adjacent minion.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_126.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_126.jpg"
+  },
+  {
+    "id": "BG20_205",
+    "dbfId": 70176,
+    "name": "Agamaggan, the Great Boar",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "Your <b>Blood Gems</b> give an extra +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_205.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_205.jpg"
+  },
+  {
+    "id": "BG20_302",
+    "dbfId": 70163,
+    "name": "Aggem Thorncurse",
+    "tier": 5,
+    "attack": 3,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "After a <b>Blood Gem</b> is played on this, give a friendly minion of each minion type +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_302.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_302.jpg"
+  },
+  {
+    "id": "BGS_010",
+    "dbfId": 59714,
+    "name": "Annihilan Battlemaster",
+    "tier": 5,
+    "attack": 5,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>Battlecry:</b> Gain +1 Health for each Health your hero is missing.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_010.jpg"
+  },
+  {
+    "id": "BG25_007",
+    "dbfId": 95259,
+    "name": "Anub'arak, Nerubian King",
+    "tier": 5,
+    "attack": 5,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "[x]<b>Deathrattle:</b> Your Undead\nhave +2 Attack for the\nrest of the game\n<i>(wherever they are)</i>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_007.jpg"
+  },
+  {
+    "id": "BG20_204",
+    "dbfId": 70158,
+    "name": "Bristleback Knight",
+    "tier": 5,
+    "attack": 5,
+    "health": 8,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>Windfury</b>, <b>Divine Shield</b>\n<b>Frenzy:</b> Gain <b>Divine Shield</b>.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_204.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_204.jpg"
+  },
+  {
+    "id": "BGS_072",
+    "dbfId": 61989,
+    "name": "Cap'n Hoggarr",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "[x]Whenever you buy a Pirate,\ngain 1 Gold.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_072.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_072.jpg"
+  },
+  {
+    "id": "BG23_012",
+    "dbfId": 80750,
+    "name": "Corrupted Myrmidon",
+    "tier": 5,
+    "attack": 3,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Start of Combat:</b> Double this minion's stats.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_012.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_012.jpg"
+  },
+  {
+    "id": "BG23_003",
+    "dbfId": 80741,
+    "name": "Critter Wrangler",
+    "tier": 5,
+    "attack": 5,
+    "health": 7,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "After you cast a <b>Spellcraft</b> spell on a minion,\ngive it +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_003.jpg"
+  },
+  {
+    "id": "BG25_043",
+    "dbfId": 97557,
+    "name": "Cyborg Drake",
+    "tier": 5,
+    "attack": 2,
+    "health": 8,
+    "race": "DRAGON",
+    "races": [
+      "MECHANICAL",
+      "DRAGON"
+    ],
+    "text": "<b>Divine Shield</b>\nYour <b>Divine Shield</b> minions have +10 Attack.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_043.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_043.jpg"
+  },
+  {
+    "id": "BG23_008",
+    "dbfId": 80746,
+    "name": "Glowscale",
+    "tier": 5,
+    "attack": 4,
+    "health": 6,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>Taunt</b>\n<b>Spellcraft:</b> Give a minion <b>Divine Shield</b> until next turn.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_008.jpg"
+  },
+  {
+    "id": "BG20_401",
+    "dbfId": 66618,
+    "name": "Holy Mecherel",
+    "tier": 5,
+    "attack": 6,
+    "health": 4,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "After another friendly minion loses <b>Divine Shield</b>, gain <b>Divine Shield</b>.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_401.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_401.jpg"
+  },
+  {
+    "id": "BG25_014",
+    "dbfId": 95273,
+    "name": "Hungering Abomination",
+    "tier": 5,
+    "attack": 3,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Avenge (1):</b> Gain +1/+1 permanently.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_014.jpg"
+  },
+  {
+    "id": "BG21_004",
+    "dbfId": 72060,
+    "name": "Insatiable Ur'zul",
+    "tier": 5,
+    "attack": 4,
+    "health": 6,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]<b><b>Taunt</b>.</b> After you play a\nDemon, consume a minion\nin Bob's Tavern to gain\nits stats.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_004.jpg"
+  },
+  {
+    "id": "BGS_012",
+    "dbfId": 59935,
+    "name": "Kangor's Apprentice",
+    "tier": 5,
+    "attack": 3,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>Deathrattle</b>: Summon the first 2 friendly Mechs that died this combat.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_012.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_012.jpg"
+  },
+  {
+    "id": "BGS_030",
+    "dbfId": 60247,
+    "name": "King Bagurgle",
+    "tier": 5,
+    "attack": 6,
+    "health": 3,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "<b>Battlecry and Deathrattle:</b> Give your other Murlocs +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_030.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_030.jpg"
+  },
+  {
+    "id": "BG23_318",
+    "dbfId": 90425,
+    "name": "Leeroy the Reckless",
+    "tier": 5,
+    "attack": 6,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "<b>Deathrattle:</b> Destroy the minion that killed this.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_318.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_318.jpg"
+  },
+  {
+    "id": "BGS_009",
+    "dbfId": 59707,
+    "name": "Lightfang Enforcer",
+    "tier": 5,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "[x]At the end of your turn,\ngive a friendly minion\nof each minion type\n+2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_009.jpg"
+  },
+  {
+    "id": "BGS_100",
+    "dbfId": 63624,
+    "name": "Lil' Rag",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "[x]After you play an Elemental,\ngive a friendly minion stats\nequal to the Elemental's\nTavern Tier.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_100.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_100.jpg"
+  },
+  {
+    "id": "BGS_021",
+    "dbfId": 60036,
+    "name": "Mama Bear",
+    "tier": 5,
+    "attack": 5,
+    "health": 5,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "Whenever you summon a Beast, give it +5/+5.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_021.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_021.jpg"
+  },
+  {
+    "id": "BG21_036",
+    "dbfId": 75180,
+    "name": "Master of Realities",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b><b>Taunt</b>.</b> After a friendly Elemental gains stats, gain +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_036.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_036.jpg"
+  },
+  {
+    "id": "BGS_043",
+    "dbfId": 60637,
+    "name": "Murozond",
+    "tier": 5,
+    "attack": 5,
+    "health": 5,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "[x]<b>Battlecry:</b> Add a minion\nfrom your last opponent's\nwarband to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_043.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_043.jpg"
+  },
+  {
+    "id": "BGS_104",
+    "dbfId": 63626,
+    "name": "Nomi, Kitchen Nightmare",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "[x]After you play an Elemental,\nElementals in Bob's Tavern\nhave +1/+1 for the rest\nof the game.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_104.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_104.jpg"
+  },
+  {
+    "id": "BG24_005",
+    "dbfId": 92398,
+    "name": "Sinrunner Blanchy",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "text": "<b>Reborn</b>. This is <b>Reborn</b> with full Health and enchantments.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_005.jpg"
+  },
+  {
+    "id": "BGS_123",
+    "dbfId": 64077,
+    "name": "Tavern Tempest",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Battlecry:</b> Add another random Elemental to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_123.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_123.jpg"
+  },
+  {
+    "id": "BG25_354",
+    "dbfId": 97408,
+    "name": "Titus Rivendare",
+    "tier": 5,
+    "attack": 1,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "Your <b>Deathrattles</b> trigger an extra time.",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_354.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_354.jpg"
+  },
+  {
+    "id": "BG24_018",
+    "dbfId": 92406,
+    "name": "Tortollan Blue Shell",
+    "tier": 5,
+    "attack": 4,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "If you lost your last combat, this minion sells for 5 Gold.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_018.jpg"
+  },
+  {
+    "id": "BG24_708",
+    "dbfId": 97270,
+    "name": "Vanessa VanCleef",
+    "tier": 5,
+    "attack": 3,
+    "health": 7,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "Whenever this attacks, give your Pirates +2/+1 permanently.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_708.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_708.jpg"
+  },
+  {
+    "id": "BG20_303",
+    "dbfId": 70165,
+    "name": "Charlga",
+    "tier": 6,
+    "attack": 4,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "At the end of your turn, play a <b>Blood Gem</b> on all friendly minions.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG20_303.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_303.jpg"
+  },
+  {
+    "id": "BG25_050",
+    "dbfId": 98867,
+    "name": "Colossus of the Sun",
+    "tier": 6,
+    "attack": 6,
+    "health": 6,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Divine Shield</b>\n<b>Reborn</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_050.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_050.jpg"
+  },
+  {
+    "id": "BG23_018",
+    "dbfId": 80756,
+    "name": "Darkgaze Elder",
+    "tier": 6,
+    "attack": 6,
+    "health": 7,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "[x]After you spend 5 Gold,\nplay a <b>Blood Gem</b> on\nfour friendly Quilboar.\n<i>(5 Gold left!)</i>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_018.jpg"
+  },
+  {
+    "id": "BGS_047",
+    "dbfId": 61047,
+    "name": "Dread Admiral Eliza",
+    "tier": 6,
+    "attack": 6,
+    "health": 7,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "Whenever a friendly Pirate attacks, give all friendly minions +2/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_047.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_047.jpg"
+  },
+  {
+    "id": "BG25_009",
+    "dbfId": 95263,
+    "name": "Eternal Summoner",
+    "tier": 6,
+    "attack": 8,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>Deathrattle:</b> Summon\n2 Eternal Knights.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_009.jpg"
+  },
+  {
+    "id": "BG21_005",
+    "dbfId": 72067,
+    "name": "Famished Felbat",
+    "tier": 6,
+    "attack": 9,
+    "health": 5,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "[x]At the end of your turn, each\nfriendly Demon consumes a\nminion in Bob's Tavern to\n  gain its stats.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_005.jpg"
+  },
+  {
+    "id": "BG25_042",
+    "dbfId": 97555,
+    "name": "Felstomper",
+    "tier": 6,
+    "attack": 3,
+    "health": 7,
+    "race": "DEMON",
+    "races": [
+      "DEMON",
+      "BEAST"
+    ],
+    "text": "[x]After you summon a\n minion in combat, give\n   your minions +3 Attack.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_042.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_042.jpg"
+  },
+  {
+    "id": "BGS_121",
+    "dbfId": 64062,
+    "name": "Gentle Djinni",
+    "tier": 6,
+    "attack": 4,
+    "health": 5,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Taunt</b>. <b>Deathrattle:</b> Add another random Elemental to your hand and summon a copy of it.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_121.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_121.jpg"
+  },
+  {
+    "id": "BGS_008",
+    "dbfId": 59687,
+    "name": "Ghastcoiler",
+    "tier": 6,
+    "attack": 7,
+    "health": 7,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>Deathrattle:</b> Summon\n2 random <b>Deathrattle</b> minions.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_008.jpg"
+  },
+  {
+    "id": "BGS_018",
+    "dbfId": 59955,
+    "name": "Goldrinn, the Great Wolf",
+    "tier": 6,
+    "attack": 4,
+    "health": 4,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>Deathrattle:</b> Give your Beasts +5/+5.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_018.jpg"
+  },
+  {
+    "id": "BG21_024",
+    "dbfId": 72389,
+    "name": "Grease Bot",
+    "tier": 6,
+    "attack": 4,
+    "health": 7,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "After a friendly minion loses <b>Divine Shield</b>, give it +2/+2 permanently.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_024.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_024.jpg"
+  },
+  {
+    "id": "BG25_044",
+    "dbfId": 96865,
+    "name": "Greta Gold-Gun",
+    "tier": 6,
+    "attack": 2,
+    "health": 9,
+    "race": "NAGA",
+    "races": [
+      "NAGA",
+      "PIRATE"
+    ],
+    "text": "[x]<b>Spellcraft:</b> Make a different\nfriendly Pirate or Naga\nGolden until next turn.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_044.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_044.jpg"
+  },
+  {
+    "id": "BGS_041",
+    "dbfId": 60630,
+    "name": "Kalecgos, Arcane Aspect",
+    "tier": 6,
+    "attack": 4,
+    "health": 12,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "After you play a minion with <b>Battlecry</b>, give your Dragons +1/+1.",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_041.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_041.jpg"
+  },
+  {
+    "id": "BGS_124",
+    "dbfId": 64081,
+    "name": "Lieutenant Garr",
+    "tier": 6,
+    "attack": 8,
+    "health": 8,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>Taunt</b>. After you play an Elemental, gain +1 Health for each Elemental you have.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_124.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_124.jpg"
+  },
+  {
+    "id": "BG22_402",
+    "dbfId": 86783,
+    "name": "Mantid Queen",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Poisonous</b>. <b>Start of Combat:</b>\nFor each of your minion\ntypes gain +5/+5, <b>Windfury</b>,\n   <b>Divine Shield</b>, or <b>Taunt</b>.",
+    "tags": [
+      "DIVINE_SHIELD",
+      "TAUNT",
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG22_402.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_402.jpg"
+  },
+  {
+    "id": "BG25_807",
+    "dbfId": 95469,
+    "name": "Mecha-Jaraxxus",
+    "tier": 6,
+    "attack": 3,
+    "health": 15,
+    "race": "DEMON",
+    "races": [
+      "MECHANICAL",
+      "DEMON"
+    ],
+    "text": "<b>Battlecry:</b> Add a random Mecha-Demon to your hand.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_807.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_807.jpg"
+  },
+  {
+    "id": "BGS_040",
+    "dbfId": 60629,
+    "name": "Nadina the Red",
+    "tier": 6,
+    "attack": 7,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>Deathrattle:</b> Give your Dragons <b>Divine Shield</b>.",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_040.jpg"
+  },
+  {
+    "id": "BG21_025",
+    "dbfId": 72391,
+    "name": "Omega Buster",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "<b>Deathrattle:</b> Summon five 1/1 Microbots. For each that doesn't fit, give your Mechs +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_025.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_025.jpg"
+  },
+  {
+    "id": "BG23_015",
+    "dbfId": 80753,
+    "name": "Orgozoa, the Tender",
+    "tier": 6,
+    "attack": 3,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Spellcraft: Discover</b> a Naga.",
+    "tags": [
+      "DISCOVER"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_015.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_015.jpg"
+  },
+  {
+    "id": "BG21_011",
+    "dbfId": 72044,
+    "name": "Seafood Slinger",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "<b>Battlecry:</b> Make a Murloc Golden.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG21_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_011.jpg"
+  },
+  {
+    "id": "BG25_020",
+    "dbfId": 95276,
+    "name": "Sister Deathwhisper",
+    "tier": 6,
+    "attack": 4,
+    "health": 11,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "After a friendly minion is <b>Reborn</b>, give your Undead +1/+3 permanently.",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG25_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_020.jpg"
+  },
+  {
+    "id": "BG24_020",
+    "dbfId": 92408,
+    "name": "Tea Master Theotar",
+    "tier": 6,
+    "attack": 6,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "[x]After you play a minion\nwith no minion type,\ngive 3 friendly minions of\n  different types +2/+2.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_020.jpg"
+  },
+  {
+    "id": "BG24_712",
+    "dbfId": 97490,
+    "name": "The Walking Fort",
+    "tier": 6,
+    "attack": 4,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "At the end of your turn, give 4 friendly <b>Taunt</b> minions +4/+4.",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG24_712.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_712.jpg"
+  },
+  {
+    "id": "BG23_013",
+    "dbfId": 80751,
+    "name": "Tidemistress Athissa",
+    "tier": 6,
+    "attack": 7,
+    "health": 8,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "[x]After you cast a spell, give\nthree friendly Naga +1/+1.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_013.jpg"
+  },
+  {
+    "id": "BG23_190",
+    "dbfId": 92882,
+    "name": "Uther the Lightbringer",
+    "tier": 6,
+    "attack": 5,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>Battlecry:</b> Set a minion's Attack and Health to 15.",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG23_190.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_190.jpg"
+  },
+  {
+    "id": "BG22_403",
+    "dbfId": 87084,
+    "name": "Young Murk-Eye",
+    "tier": 6,
+    "attack": 8,
+    "health": 5,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "[x]At the end of your turn, the\nMurloc to the left of this\ntriggers its <b>Battlecry</b>.",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BG22_403.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_403.jpg"
+  },
+  {
+    "id": "BGS_022",
+    "dbfId": 60040,
+    "name": "Zapp Slywick",
+    "tier": 6,
+    "attack": 7,
+    "health": 10,
+    "race": null,
+    "races": [],
+    "text": "[x]<b>Windfury</b>\nThis minion always attacks\nthe enemy minion with\nthe lowest Attack.",
+    "tags": [
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/enUS/256x/BGS_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_022.jpg"
+  }
+]

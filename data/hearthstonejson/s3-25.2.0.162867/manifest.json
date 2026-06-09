@@ -1,0 +1,21 @@
+{
+  "season": "Battlegrounds Season 3",
+  "patch": "25.2.0",
+  "build": 162867,
+  "source": "https://api.hearthstonejson.com/v1/162867/",
+  "downloadedAt": "2026-06-09T01:32:50.836Z",
+  "filter": {
+    "set": "BATTLEGROUNDS",
+    "type": "MINION",
+    "isBattlegroundsPoolMinion": true
+  },
+  "poolCount": 160,
+  "tiers": {
+    "1": 20,
+    "2": 25,
+    "3": 31,
+    "4": 30,
+    "5": 27,
+    "6": 27
+  }
+}

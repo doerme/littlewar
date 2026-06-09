@@ -1,0 +1,2583 @@
+[
+  {
+    "id": "BGS_116",
+    "dbfId": 64042,
+    "name": "刷新畸体",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>战吼：</b>你下一次<b>刷新</b>酒馆的消耗为（0）枚铸币。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_116.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_116.jpg"
+  },
+  {
+    "id": "BG25_045",
+    "dbfId": 96774,
+    "name": "刺棘船长",
+    "tier": 1,
+    "attack": 4,
+    "health": 1,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "PIRATE"
+    ],
+    "text": "在一张卡牌被置入你的手牌后，直到下个回合，获得+1生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_045.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_045.jpg"
+  },
+  {
+    "id": "BG20_100",
+    "dbfId": 70143,
+    "name": "剃刀沼泽地卜师",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>战吼：</b>获得一张<b>鲜血宝石</b>。",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_100.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_100.jpg"
+  },
+  {
+    "id": "BGS_115",
+    "dbfId": 64038,
+    "name": "商贩元素",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "当你出售本随从时，将一张2/2的元素牌置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_115.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_115.jpg"
+  },
+  {
+    "id": "BG25_001",
+    "dbfId": 95246,
+    "name": "复活的骑兵",
+    "tier": 1,
+    "attack": 2,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>嘲讽</b>，<b>复生</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_001.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_001.jpg"
+  },
+  {
+    "id": "BG23_352",
+    "dbfId": 92871,
+    "name": "小费酒客",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "在你的回合结束时，如果你有未花费的铸币，获得+1/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_352.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_352.jpg"
+  },
+  {
+    "id": "BG21_027",
+    "dbfId": 74659,
+    "name": "异变多彩龙",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "在你提升酒馆等级后，每有一条友方的龙，便获得+1攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_027.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_027.jpg"
+  },
+  {
+    "id": "BGS_004",
+    "dbfId": 59670,
+    "name": "愤怒编织者",
+    "tier": 1,
+    "attack": 1,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_004.jpg"
+  },
+  {
+    "id": "BG24_009",
+    "dbfId": 92400,
+    "name": "挑食魔犬",
+    "tier": 1,
+    "attack": 1,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>战吼：</b>随机吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_009.jpg"
+  },
+  {
+    "id": "BG20_301",
+    "dbfId": 70147,
+    "name": "晾膘的游客",
+    "tier": 1,
+    "attack": 1,
+    "health": 2,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "当你出售本随从时，获得2张<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_301.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_301.jpg"
+  },
+  {
+    "id": "BG22_401",
+    "dbfId": 86779,
+    "name": "沼泽前锋",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "在你召唤一个鱼人后，获得+1攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG22_401.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_401.jpg"
+  },
+  {
+    "id": "BGS_061",
+    "dbfId": 61061,
+    "name": "海盗无赖",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "<b>亡语：</b>召唤一个1/1的海盗并使其立即发起攻击。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_061.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_061.jpg"
+  },
+  {
+    "id": "BG21_022",
+    "dbfId": 72387,
+    "name": "狗狗机器人",
+    "tier": 1,
+    "attack": 2,
+    "health": 1,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "<b>圣盾</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_022.jpg"
+  },
+  {
+    "id": "BGS_055",
+    "dbfId": 61055,
+    "name": "甲板杂兵",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "<b>战吼：</b>提升酒馆等级所需的铸币减少（1）枚。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_055.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_055.jpg"
+  },
+  {
+    "id": "BG24_300",
+    "dbfId": 97594,
+    "name": "瞌睡雏龙",
+    "tier": 1,
+    "attack": 0,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b><b>嘲讽</b></b>。每当该随从受到攻击时，永久获得+1攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_300.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_300.jpg"
+  },
+  {
+    "id": "BG21_029",
+    "dbfId": 74910,
+    "name": "粗鄙小鬼",
+    "tier": 1,
+    "attack": 1,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>亡语：</b>召唤两个1/1的小鬼。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_029.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_029.jpg"
+  },
+  {
+    "id": "BGS_019",
+    "dbfId": 59968,
+    "name": "红色雏龙",
+    "tier": 1,
+    "attack": 2,
+    "health": 2,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>战斗开始时：</b>随机对一个敌方随从造成等同于友方龙的数量的\n伤害。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_019.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_019.jpg"
+  },
+  {
+    "id": "BG25_013",
+    "dbfId": 95271,
+    "name": "腐皮豺狼人",
+    "tier": 1,
+    "attack": 1,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "在本场战斗中，每有一个友方随从死亡，便具有+1攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_013.jpg"
+  },
+  {
+    "id": "BG23_002",
+    "dbfId": 80740,
+    "name": "贝类收藏家",
+    "tier": 1,
+    "attack": 3,
+    "health": 1,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>战吼：</b>将一张铸币置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_002.jpg"
+  },
+  {
+    "id": "BG23_000",
+    "dbfId": 80738,
+    "name": "迷你侍从",
+    "tier": 1,
+    "attack": 1,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_000.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_000.jpg"
+  },
+  {
+    "id": "BG19_010",
+    "dbfId": 70790,
+    "name": "下水道老鼠",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>亡语：</b>召唤一只2/3并具有<b>嘲讽</b>的龟。",
+    "tags": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG19_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG19_010.jpg"
+  },
+  {
+    "id": "BG20_102",
+    "dbfId": 70162,
+    "name": "坚牙野猪人",
+    "tier": 2,
+    "attack": 5,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在<b>鲜血宝石</b>被用于该随从后，直到下个回合，获得<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_102.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_102.jpg"
+  },
+  {
+    "id": "BG22_202",
+    "dbfId": 87060,
+    "name": "塔德",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "当你出售本随从时，随机将另一张鱼人牌置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG22_202.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_202.jpg"
+  },
+  {
+    "id": "BG25_033",
+    "dbfId": 97537,
+    "name": "尸体提炼师",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "PIRATE"
+    ],
+    "text": "<b>复仇（4）：</b>出售本随从可多获得1枚铸币。4<b>复仇（4）：</b>出售本随从可多获得1枚铸币。<i>（可额外获得{0}枚！）</i>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_033.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_033.jpg"
+  },
+  {
+    "id": "BGS_082",
+    "dbfId": 63435,
+    "name": "展馆茶杯",
+    "tier": 2,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>随机使三个不同类型的友方随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_082.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_082.jpg"
+  },
+  {
+    "id": "BG23_357",
+    "dbfId": 93321,
+    "name": "心灵泥魔",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>战吼：</b>选择一个友方恶魔，使其吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_357.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_357.jpg"
+  },
+  {
+    "id": "BGS_038",
+    "dbfId": 60626,
+    "name": "暮光使者",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>嘲讽，战吼：</b>使一条友方的龙获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_038.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_038.jpg"
+  },
+  {
+    "id": "BGS_075",
+    "dbfId": 62162,
+    "name": "暴怒的巨蜥",
+    "tier": 2,
+    "attack": 3,
+    "health": 2,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "在你使用一张<b>亡语</b>随从牌后，获得+1/+2。",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_075.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_075.jpg"
+  },
+  {
+    "id": "BG25_011",
+    "dbfId": 95267,
+    "name": "死亡群居蛛魔",
+    "tier": 2,
+    "attack": 1,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>战吼：</b>在本局对战的剩余时间内，使你的亡灵获得+1攻击力<i>(无论它们在哪)</i>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_011.jpg"
+  },
+  {
+    "id": "BG25_008",
+    "dbfId": 95261,
+    "name": "永恒骑士",
+    "tier": 2,
+    "attack": 4,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "在本局对战中，每有一个永恒骑士死亡，便具有+1/+1<i>（无论本随从在哪）</i>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_008.jpg"
+  },
+  {
+    "id": "BGS_120",
+    "dbfId": 64056,
+    "name": "派对元素",
+    "tier": 2,
+    "attack": 4,
+    "health": 2,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "在你使用一张元素牌后，随机使另一个友方元素获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_120.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_120.jpg"
+  },
+  {
+    "id": "BG23_004",
+    "dbfId": 80742,
+    "name": "深海钓客",
+    "tier": 2,
+    "attack": 2,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+3生命值和<b>嘲讽</b>。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_004.jpg"
+  },
+  {
+    "id": "BG25_040",
+    "dbfId": 97551,
+    "name": "烈火飞鱼",
+    "tier": 2,
+    "attack": 1,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "MURLOC",
+      "DRAGON"
+    ],
+    "text": "在你使用一张<b>战吼</b>随从牌后，获得+1/+1。",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_040.jpg"
+  },
+  {
+    "id": "BG23_009",
+    "dbfId": 80747,
+    "name": "熔岩潜伏者",
+    "tier": 2,
+    "attack": 2,
+    "health": 5,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "每回合对此随从施放的第一张<b>塑造法术</b>的法术牌永久有效。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_009.jpg"
+  },
+  {
+    "id": "BGS_127",
+    "dbfId": 64296,
+    "name": "熔融岩石",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>嘲讽</b>\n在你使用一张元素牌后，获得+1生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_127.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_127.jpg"
+  },
+  {
+    "id": "BGS_049",
+    "dbfId": 61049,
+    "name": "白赚赌徒",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "出售该随从可以获得3枚铸币。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_049.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_049.jpg"
+  },
+  {
+    "id": "BG24_715",
+    "dbfId": 97604,
+    "name": "耐心的侦查员",
+    "tier": 2,
+    "attack": 1,
+    "health": 1,
+    "race": null,
+    "races": [],
+    "text": "当你出售本随从时，<b>发现</b>一个等级1的随从。<i>（每回合都会升级！）</i>",
+    "tags": [
+      "DISCOVER"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_715.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_715.jpg"
+  },
+  {
+    "id": "BG23_001",
+    "dbfId": 80739,
+    "name": "蜗牛骑兵",
+    "tier": 2,
+    "attack": 4,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>每回合一次：</b>在你施放一个法术后，获得+2生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_001.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_001.jpg"
+  },
+  {
+    "id": "BG25_022",
+    "dbfId": 95280,
+    "name": "血色骷髅",
+    "tier": 2,
+    "attack": 1,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>复生</b>。<b>亡语：</b>使一个友方亡灵获得+1/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_022.jpg"
+  },
+  {
+    "id": "BG_AV_309",
+    "dbfId": 95997,
+    "name": "被背小鬼",
+    "tier": 2,
+    "attack": 4,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>亡语：</b>召唤一个4/1的小鬼。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG_AV_309.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG_AV_309.jpg"
+  },
+  {
+    "id": "BG20_101",
+    "dbfId": 70157,
+    "name": "路霸野猪人",
+    "tier": 2,
+    "attack": 2,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>暴怒：</b>获得一张<b>鲜血宝石</b>。",
+    "tags": [
+      "FRENZY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_101.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_101.jpg"
+  },
+  {
+    "id": "BG21_000",
+    "dbfId": 72042,
+    "name": "跳蛙骑士",
+    "tier": 2,
+    "attack": 3,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>亡语：</b>使一个友方野兽获得+1/+1以及此\n<b>亡语</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_000.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_000.jpg"
+  },
+  {
+    "id": "BG21_006",
+    "dbfId": 72059,
+    "name": "躁动欺诈者",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>亡语：</b>使另一个友方随从获得本随从的生命值上限。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_006.jpg"
+  },
+  {
+    "id": "BG20_203",
+    "dbfId": 70153,
+    "name": "野猪预言者",
+    "tier": 2,
+    "attack": 2,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "<b>嘲讽</b>。在你使用一张野猪人后，获得一张<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_203.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_203.jpg"
+  },
+  {
+    "id": "BG21_013",
+    "dbfId": 72072,
+    "name": "雏龙走私商",
+    "tier": 2,
+    "attack": 2,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "在一条友方的龙获得攻击力后，使其获得+1生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_013.jpg"
+  },
+  {
+    "id": "BGS_071",
+    "dbfId": 61930,
+    "name": "偏折机器人",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "<b>圣盾</b>\n在战斗阶段中，每当你召唤一个机械，便获得+2攻击力和<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_071.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_071.jpg"
+  },
+  {
+    "id": "BG23_361",
+    "dbfId": 93382,
+    "name": "军团监工",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "鲍勃的酒馆中的随从获得+2/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_361.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_361.jpg"
+  },
+  {
+    "id": "BG20_103",
+    "dbfId": 70171,
+    "name": "刺背蛮兵",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "每个回合中第一张被用于该随从的<b>鲜血宝石</b>使其额外获得+3/+3。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_103.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_103.jpg"
+  },
+  {
+    "id": "BG24_707",
+    "dbfId": 97115,
+    "name": "刺鬃废料铁匠",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在一个友方<b>嘲讽</b>随从死亡后，获得一张<b>鲜血宝石</b>。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_707.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_707.jpg"
+  },
+  {
+    "id": "BGS_048",
+    "dbfId": 61048,
+    "name": "南海勇夫",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "<b>战吼：</b>使一个友方海盗获得+1/+1。在本回合中你每购买过一个海盗，重复一次。",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_048.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_048.jpg"
+  },
+  {
+    "id": "BG21_039",
+    "dbfId": 76566,
+    "name": "卡萨纳提尔",
+    "tier": 3,
+    "attack": 5,
+    "health": 4,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "你的其他恶魔获得+2攻击力。你的英雄获得<b>免疫</b>。",
+    "tags": [
+      "IMMUNE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_039.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_039.jpg"
+  },
+  {
+    "id": "BGS_200",
+    "dbfId": 65660,
+    "name": "古神的卫士",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>亡语：</b>将一张铸币置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_200.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_200.jpg"
+  },
+  {
+    "id": "BG23_014",
+    "dbfId": 80752,
+    "name": "复仇者帕什玛",
+    "tier": 3,
+    "attack": 4,
+    "health": 5,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>复仇（3）：</b>获得一张你当前或更低等级的<b>塑造法术</b>的法术牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_014.jpg"
+  },
+  {
+    "id": "BG23_192",
+    "dbfId": 93835,
+    "name": "大副皮普",
+    "tier": 3,
+    "attack": 5,
+    "health": 4,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "该随从仅需2个复制即可变为金色。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_192.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_192.jpg"
+  },
+  {
+    "id": "BG25_002",
+    "dbfId": 95249,
+    "name": "宴会食尸鬼",
+    "tier": 3,
+    "attack": 2,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>复仇（1）：</b>使每个随从类型的各一个友方随从获得+3攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_002.jpg"
+  },
+  {
+    "id": "BGS_078",
+    "dbfId": 62230,
+    "name": "巨大的金刚鹦鹉",
+    "tier": 3,
+    "attack": 5,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "在该随从攻击后，触发另一个友方随从的<b>亡语</b>。",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_078.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_078.jpg"
+  },
+  {
+    "id": "BG25_006",
+    "dbfId": 95257,
+    "name": "巫妖医生",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>嘲讽</b>。在你的回合开始时，使你在上一场战斗中死亡的随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_006.jpg"
+  },
+  {
+    "id": "BGS_110",
+    "dbfId": 63622,
+    "name": "帝国之手",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "每当一个友方<b>嘲讽</b>随从受到攻击时，使其永久获得+2攻击力。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_110.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_110.jpg"
+  },
+  {
+    "id": "BG21_030",
+    "dbfId": 74929,
+    "name": "幼苗催生员",
+    "tier": 3,
+    "attack": 1,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>复仇（3）：</b>使相邻的随从永久获得+2/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_030.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_030.jpg"
+  },
+  {
+    "id": "BG20_201",
+    "dbfId": 70144,
+    "name": "扛旗野猪人",
+    "tier": 3,
+    "attack": 1,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在你的回合结束时，对相邻的随从使用一张<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_201.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_201.jpg"
+  },
+  {
+    "id": "BG24_719",
+    "dbfId": 97957,
+    "name": "无面信徒",
+    "tier": 3,
+    "attack": 6,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>将一个随从变形成为高一级的随从。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_719.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_719.jpg"
+  },
+  {
+    "id": "BG21_015",
+    "dbfId": 72062,
+    "name": "泰蕾苟萨",
+    "tier": 3,
+    "attack": 4,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "该随从可永久保留战斗阶段受到的你的额外效果。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_015.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_015.jpg"
+  },
+  {
+    "id": "BGS_081",
+    "dbfId": 62734,
+    "name": "海上掠夺者",
+    "tier": 3,
+    "attack": 4,
+    "health": 5,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "每当你使用一张海盗牌时，获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_081.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_081.jpg"
+  },
+  {
+    "id": "BG23_011",
+    "dbfId": 80749,
+    "name": "滩头指挥官",
+    "tier": 3,
+    "attack": 2,
+    "health": 2,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>塑造法术：</b>直到下个回合，每有一个友方纳迦，使一个随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_011.jpg"
+  },
+  {
+    "id": "BGS_002",
+    "dbfId": 59660,
+    "name": "灵魂杂耍者",
+    "tier": 3,
+    "attack": 3,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "在一个友方恶魔死亡后，随机对一个敌方随从造成3点伤害。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_002.jpg"
+  },
+  {
+    "id": "BG21_021",
+    "dbfId": 72069,
+    "name": "烟雾元素",
+    "tier": 3,
+    "attack": 3,
+    "health": 3,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>战吼：</b>使一个友方元素获得等同于你的酒馆等级的属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_021.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_021.jpg"
+  },
+  {
+    "id": "BGS_119",
+    "dbfId": 64054,
+    "name": "爆裂飓风",
+    "tier": 3,
+    "attack": 4,
+    "health": 1,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>圣盾，风怒</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_119.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_119.jpg"
+  },
+  {
+    "id": "BG24_500",
+    "dbfId": 95006,
+    "name": "琥珀卫士",
+    "tier": 3,
+    "attack": 3,
+    "health": 2,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>战斗开始时：</b>使另一条友方的龙获得+2/+2和<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_500.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_500.jpg"
+  },
+  {
+    "id": "BG21_010",
+    "dbfId": 72064,
+    "name": "筋肉鱼人",
+    "tier": 3,
+    "attack": 4,
+    "health": 2,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "<b>战吼：</b>每有一个其他友方鱼人，便获得+2/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_010.jpg"
+  },
+  {
+    "id": "BG20_105",
+    "dbfId": 70175,
+    "name": "荆棘召唤者",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>战吼，亡语：</b>获得一张<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_105.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_105.jpg"
+  },
+  {
+    "id": "BG24_003",
+    "dbfId": 92397,
+    "name": "虚空幼龙",
+    "tier": 3,
+    "attack": 1,
+    "health": 5,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "在你的回合结束时，使你的龙获得+1攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_003.jpg"
+  },
+  {
+    "id": "BG25_041",
+    "dbfId": 97553,
+    "name": "邪能元素",
+    "tier": 3,
+    "attack": 3,
+    "health": 1,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL",
+      "DEMON"
+    ],
+    "text": "<b>战吼：</b>在本局对战的剩余时间内，鲍勃的酒馆中的随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_041.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_041.jpg"
+  },
+  {
+    "id": "BGS_034",
+    "dbfId": 60558,
+    "name": "青铜守卫",
+    "tier": 3,
+    "attack": 2,
+    "health": 1,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>圣盾，复生</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_034.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_034.jpg"
+  },
+  {
+    "id": "BG_DS1_070",
+    "dbfId": 96778,
+    "name": "驯兽师",
+    "tier": 3,
+    "attack": 4,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>使一个友方野兽获得+2/+2和<b>嘲讽</b>。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG_DS1_070.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG_DS1_070.jpg"
+  },
+  {
+    "id": "BG21_002",
+    "dbfId": 72055,
+    "name": "鸟类的伙伴",
+    "tier": 3,
+    "attack": 2,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>复仇（1）：</b>使你的野兽获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_002.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_002.jpg"
+  },
+  {
+    "id": "BG25_005",
+    "dbfId": 95255,
+    "name": "黏冻大肚怪",
+    "tier": 3,
+    "attack": 3,
+    "health": 5,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "在一个友方随从<b>复生</b>后，获得+3/+3。",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_005.jpg"
+  },
+  {
+    "id": "BG21_007",
+    "dbfId": 72066,
+    "name": "不耐烦的末日预言者",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>复仇（4）：</b>随机将一张恶魔牌置入你的\n手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_007.jpg"
+  },
+  {
+    "id": "BG23_007",
+    "dbfId": 80745,
+    "name": "乘波骑士",
+    "tier": 4,
+    "attack": 2,
+    "health": 8,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2/+2和<b>风怒</b>。",
+    "tags": [
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_007.jpg"
+  },
+  {
+    "id": "BG20_202",
+    "dbfId": 70151,
+    "name": "亡灵侍僧",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>战吼：</b>对一个友方随从使用两张<b>鲜血宝石</b>并使其偷取相邻随从的所有<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_202.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_202.jpg"
+  },
+  {
+    "id": "BG25_032",
+    "dbfId": 97535,
+    "name": "佩吉·斯特迪伯",
+    "tier": 4,
+    "attack": 6,
+    "health": 5,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "在一张卡牌被置入你的手牌后，使另一个友方海盗获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_032.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_032.jpg"
+  },
+  {
+    "id": "BG25_104",
+    "dbfId": 98681,
+    "name": "克罗诺姆",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "当本随从在鲍勃的酒馆中时，会获得出售的随从的属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_104.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_104.jpg"
+  },
+  {
+    "id": "BG25_039",
+    "dbfId": 97549,
+    "name": "刺豚野猪",
+    "tier": 4,
+    "attack": 2,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR",
+      "NAGA"
+    ],
+    "text": "在法术被用于该随从后，直到下个回合，获得<b>剧毒</b>。",
+    "tags": [
+      "POISONOUS"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_039.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_039.jpg"
+  },
+  {
+    "id": "BG20_207",
+    "dbfId": 70184,
+    "name": "劲爆二人组",
+    "tier": 4,
+    "attack": 5,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>嘲讽</b>\n在<b>鲜血宝石</b>被用于另一个野猪人后，获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_207.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_207.jpg"
+  },
+  {
+    "id": "BG21_003",
+    "dbfId": 72045,
+    "name": "唤生响尾蛇",
+    "tier": 4,
+    "attack": 5,
+    "health": 3,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>战吼：</b>使一只友方野兽获得<b>复生</b>。",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_003.jpg"
+  },
+  {
+    "id": "BG21_040",
+    "dbfId": 76902,
+    "name": "回收魔灵",
+    "tier": 4,
+    "attack": 5,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "在你使用一张元素牌后，你下一次<b>刷新</b>酒馆的消耗减少（1）枚铸币。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_040.jpg"
+  },
+  {
+    "id": "BG23_353",
+    "dbfId": 93099,
+    "name": "宝藏追寻者伊莉斯",
+    "tier": 4,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "在你<b>刷新</b>5次后，找到<b>黄金</b>猿！<i>（还剩5次！）</i>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_353.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_353.jpg"
+  },
+  {
+    "id": "BGS_083",
+    "dbfId": 63487,
+    "name": "展馆茶壶",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>随机使三个不同类型的友方随从获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_083.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_083.jpg"
+  },
+  {
+    "id": "BG24_023",
+    "dbfId": 92411,
+    "name": "戒卫石裔魔",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>使一个随从获得+6生命值和<b>嘲讽</b>。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_023.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_023.jpg"
+  },
+  {
+    "id": "BGS_066",
+    "dbfId": 61066,
+    "name": "掘金者",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "在你的回合结束时，你每有一个金色友方随从，便获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_066.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_066.jpg"
+  },
+  {
+    "id": "BGS_056",
+    "dbfId": 61056,
+    "name": "撕心狼队长",
+    "tier": 4,
+    "attack": 4,
+    "health": 6,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "每当其他友方海盗攻击时，使其获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_056.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_056.jpg"
+  },
+  {
+    "id": "BG25_010",
+    "dbfId": 95265,
+    "name": "断手被遗忘者",
+    "tier": 4,
+    "attack": 2,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>亡语：</b>召唤一只2/2并具有<b>复生</b>的手。",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_010.jpg"
+  },
+  {
+    "id": "BG23_010",
+    "dbfId": 80748,
+    "name": "日暮蛮兵",
+    "tier": 4,
+    "attack": 5,
+    "health": 4,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "在你施放一个法术后，获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_010.jpg"
+  },
+  {
+    "id": "BG25_023",
+    "dbfId": 95282,
+    "name": "灵魂切分者",
+    "tier": 4,
+    "attack": 4,
+    "health": 2,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>复生</b>。<b>战斗开始时：</b>使一个友方亡灵获得<b>复生</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_023.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_023.jpg"
+  },
+  {
+    "id": "BG21_020",
+    "dbfId": 72068,
+    "name": "炫目的光耀之子",
+    "tier": 4,
+    "attack": 2,
+    "health": 5,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>复仇（2）：</b>鲍勃的酒馆中的元素在本局对战的剩余时间内获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_020.jpg"
+  },
+  {
+    "id": "BG25_046",
+    "dbfId": 96703,
+    "name": "熔岩鱼人",
+    "tier": 4,
+    "attack": 1,
+    "health": 1,
+    "race": "MURLOC",
+    "races": [
+      "ELEMENTAL",
+      "MURLOC"
+    ],
+    "text": "在你的回合结束时，获得+1/+1。在本回合中你每使用过一张随从牌，重复一次。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_046.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_046.jpg"
+  },
+  {
+    "id": "BG21_014",
+    "dbfId": 72073,
+    "name": "珍稀增强幼龙",
+    "tier": 4,
+    "attack": 3,
+    "health": 3,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>战斗开始时：</b>每有一条友方的龙，便使相邻的随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_014.jpg"
+  },
+  {
+    "id": "BG23_362",
+    "dbfId": 94199,
+    "name": "艾卓曼德斯",
+    "tier": 4,
+    "attack": 3,
+    "health": 6,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "每当该随从攻击时，对目标及其相邻随从造成3点伤害。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_362.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_362.jpg"
+  },
+  {
+    "id": "BG24_022",
+    "dbfId": 92410,
+    "name": "谋略大师伦德尔",
+    "tier": 4,
+    "attack": 4,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "在你的回合结束时，偷取鲍勃的酒馆中等级最高的随从。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_022.jpg"
+  },
+  {
+    "id": "BG25_016",
+    "dbfId": 95286,
+    "name": "辛多雷直射手",
+    "tier": 4,
+    "attack": 3,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>风怒</b>，<b>圣盾</b>。每当该随从攻击时，移除目标的<b>复生</b>和<b>嘲讽</b>。",
+    "tags": [
+      "REBORN",
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_016.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_016.jpg"
+  },
+  {
+    "id": "BG25_309",
+    "dbfId": 96167,
+    "name": "达基萨斯将军",
+    "tier": 4,
+    "attack": 2,
+    "health": 8,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>战吼：</b>将一张2/1且可以使另一条龙获得+5攻击力的燃翼置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_309.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_309.jpg"
+  },
+  {
+    "id": "BGS_126",
+    "dbfId": 64189,
+    "name": "野火元素",
+    "tier": 4,
+    "attack": 7,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "在该随从攻击并消灭一个随从后，随机对一个相邻的随从造成超过目标生命值的伤害。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_126.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_126.jpg"
+  },
+  {
+    "id": "BG25_004",
+    "dbfId": 95253,
+    "name": "附灵女妖",
+    "tier": 4,
+    "attack": 2,
+    "health": 7,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>战吼：</b>使一个亡灵获得+2/+7。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_004.jpg"
+  },
+  {
+    "id": "BG24_017",
+    "dbfId": 92405,
+    "name": "随从滚球",
+    "tier": 4,
+    "attack": 5,
+    "health": 5,
+    "race": "ALL",
+    "races": [
+      "ALL"
+    ],
+    "text": "当你出售本随从时，随机使一个友方随从获得本随从的属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_017.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_017.jpg"
+  },
+  {
+    "id": "BG20_106",
+    "dbfId": 70188,
+    "name": "震地者",
+    "tier": 4,
+    "attack": 2,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在<b>鲜血宝石</b>被用于该随从后，直到下个回合，使你的其他随从获得+2攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_106.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_106.jpg"
+  },
+  {
+    "id": "BGS_204",
+    "dbfId": 66227,
+    "name": "鬼狱火",
+    "tier": 4,
+    "attack": 6,
+    "health": 6,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "在你召唤一个恶魔后，便永久获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_204.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_204.jpg"
+  },
+  {
+    "id": "BG23_006",
+    "dbfId": 80744,
+    "name": "鳗缚弓箭手",
+    "tier": 4,
+    "attack": 4,
+    "health": 4,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+8攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_006.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_006.jpg"
+  },
+  {
+    "id": "BGS_104",
+    "dbfId": 63626,
+    "name": "“厨房煞星”诺米",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "在你使用一张元素牌后，鲍勃的酒馆中的元素在本局对战的剩余时间内获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_104.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_104.jpg"
+  },
+  {
+    "id": "BGS_009",
+    "dbfId": 59707,
+    "name": "光牙执行者",
+    "tier": 5,
+    "attack": 2,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "在你的回合结束时，随机使每个随从类型的各一个友方随从获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_009.jpg"
+  },
+  {
+    "id": "BG20_204",
+    "dbfId": 70158,
+    "name": "刺背骑士",
+    "tier": 5,
+    "attack": 5,
+    "health": 8,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "<b>风怒</b>，<b>圣盾</b>，<b>暴怒：</b>获得<b>圣盾</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_204.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_204.jpg"
+  },
+  {
+    "id": "BGS_012",
+    "dbfId": 59935,
+    "name": "坎格尔的学徒",
+    "tier": 5,
+    "attack": 3,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>亡语</b>：召唤本场战斗中最先死亡的两个友方机械。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_012.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_012.jpg"
+  },
+  {
+    "id": "BGS_043",
+    "dbfId": 60637,
+    "name": "姆诺兹多",
+    "tier": 5,
+    "attack": 5,
+    "health": 5,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "<b>战吼：</b>将你上一个对手的战队中的一个随从置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_043.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_043.jpg"
+  },
+  {
+    "id": "BGS_010",
+    "dbfId": 59714,
+    "name": "安尼赫兰战场军官",
+    "tier": 5,
+    "attack": 5,
+    "health": 1,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>战吼：</b>你的英雄每缺失一点生命值，便获得+1生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_010.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_010.jpg"
+  },
+  {
+    "id": "BG23_003",
+    "dbfId": 80741,
+    "name": "小动物照管员",
+    "tier": 5,
+    "attack": 5,
+    "health": 7,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "在你对一个随从施放<b>塑造法术</b>的法术后，使其获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_003.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_003.jpg"
+  },
+  {
+    "id": "BGS_100",
+    "dbfId": 63624,
+    "name": "小拉格",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "在你使用一张元素牌后，使一个友方随从获得等同于该元素等级的属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_100.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_100.jpg"
+  },
+  {
+    "id": "BG23_012",
+    "dbfId": 80750,
+    "name": "已腐蚀的侍从",
+    "tier": 5,
+    "attack": 3,
+    "health": 3,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>战斗开始时：</b>该随从的属性值翻倍。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_012.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_012.jpg"
+  },
+  {
+    "id": "BGS_030",
+    "dbfId": 60247,
+    "name": "拜戈尔格国王",
+    "tier": 5,
+    "attack": 6,
+    "health": 3,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "<b>战吼，亡语：</b>使你的其他鱼人获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_030.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_030.jpg"
+  },
+  {
+    "id": "BG25_354",
+    "dbfId": 97408,
+    "name": "提图斯·瑞文戴尔",
+    "tier": 5,
+    "attack": 1,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "你的<b>亡语</b>额外触发一次。",
+    "tags": [
+      "DEATHRATTLE"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_354.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_354.jpg"
+  },
+  {
+    "id": "BG20_401",
+    "dbfId": 66618,
+    "name": "机鱼圣者",
+    "tier": 5,
+    "attack": 6,
+    "health": 4,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "在另一个友方随从失去<b>圣盾</b>后，获得\n<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_401.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_401.jpg"
+  },
+  {
+    "id": "BG24_708",
+    "dbfId": 97270,
+    "name": "梵妮莎·范克里夫",
+    "tier": 5,
+    "attack": 3,
+    "health": 7,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "每当该随从攻击时，使你的海盗永久获得+2/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_708.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_708.jpg"
+  },
+  {
+    "id": "BGS_021",
+    "dbfId": 60036,
+    "name": "熊妈妈",
+    "tier": 5,
+    "attack": 5,
+    "health": 5,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "每当你召唤一个野兽，使其获得+5/+5。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_021.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_021.jpg"
+  },
+  {
+    "id": "BG21_036",
+    "dbfId": 75180,
+    "name": "现境大师",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>嘲讽</b>\n在一个友方元素获得属性值后，获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_036.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_036.jpg"
+  },
+  {
+    "id": "BG24_005",
+    "dbfId": 92398,
+    "name": "罪奔者布兰契",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "text": "<b>复生</b>。该随从<b>复生</b>时会具有所有生命值和额外效果。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_005.jpg"
+  },
+  {
+    "id": "BG23_318",
+    "dbfId": 90425,
+    "name": "莽神火车王",
+    "tier": 5,
+    "attack": 6,
+    "health": 2,
+    "race": null,
+    "races": [],
+    "text": "<b>亡语：</b>消灭击杀本随从的随从。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_318.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_318.jpg"
+  },
+  {
+    "id": "BG24_018",
+    "dbfId": 92406,
+    "name": "蓝壳始祖龟",
+    "tier": 5,
+    "attack": 4,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "如果你输掉了上一场战斗，出售该随从可以获得5枚铸币。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_018.jpg"
+  },
+  {
+    "id": "BG25_007",
+    "dbfId": 95259,
+    "name": "蛛魔之王阿努巴拉克",
+    "tier": 5,
+    "attack": 5,
+    "health": 3,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>亡语：</b>在本局对战的剩余时间内，你的亡灵获得+2攻击力<i>(无论它们在哪)</i>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_007.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_007.jpg"
+  },
+  {
+    "id": "BG21_004",
+    "dbfId": 72060,
+    "name": "贪食的乌祖尔",
+    "tier": 5,
+    "attack": 4,
+    "health": 6,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "<b>嘲讽</b>\n在你使用一张恶魔牌后，吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_004.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_004.jpg"
+  },
+  {
+    "id": "BG25_043",
+    "dbfId": 97557,
+    "name": "赛博格幼龙",
+    "tier": 5,
+    "attack": 2,
+    "health": 8,
+    "race": "DRAGON",
+    "races": [
+      "MECHANICAL",
+      "DRAGON"
+    ],
+    "text": "<b>圣盾</b>。你的<b>圣盾</b>随从获得+10攻击力。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_043.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_043.jpg"
+  },
+  {
+    "id": "BGS_123",
+    "dbfId": 64077,
+    "name": "酒馆旋风",
+    "tier": 5,
+    "attack": 4,
+    "health": 4,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>战吼：</b>随机将一张其他元素牌置入你的\n手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_123.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_123.jpg"
+  },
+  {
+    "id": "BG23_008",
+    "dbfId": 80746,
+    "name": "闪鳞纳迦",
+    "tier": 5,
+    "attack": 4,
+    "health": 6,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "<b>嘲讽</b>，<b>塑造法术：</b>直到下个回合，使一个随从获得<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_008.jpg"
+  },
+  {
+    "id": "BG20_302",
+    "dbfId": 70163,
+    "name": "阿格姆·棘咒",
+    "tier": 5,
+    "attack": 3,
+    "health": 6,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在<b>鲜血宝石</b>被用于该随从后，使每个随从类型的各一个友方随从获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_302.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_302.jpg"
+  },
+  {
+    "id": "BG20_205",
+    "dbfId": 70176,
+    "name": "阿迦玛甘，野猪之神",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_205.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_205.jpg"
+  },
+  {
+    "id": "BGS_072",
+    "dbfId": 61989,
+    "name": "霍格船长",
+    "tier": 5,
+    "attack": 6,
+    "health": 6,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "每当你购买一个海盗，获得1枚铸币。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_072.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_072.jpg"
+  },
+  {
+    "id": "BG25_014",
+    "dbfId": 95273,
+    "name": "饥饿的憎恶",
+    "tier": 5,
+    "attack": 3,
+    "health": 4,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>复仇（1)：</b>永久获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_014.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_014.jpg"
+  },
+  {
+    "id": "BGS_047",
+    "dbfId": 61047,
+    "name": "亡灵舰长伊丽扎",
+    "tier": 6,
+    "attack": 6,
+    "health": 7,
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "text": "每当一个友方海盗攻击时，使所有友方随从获得+2/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_047.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_047.jpg"
+  },
+  {
+    "id": "BG25_020",
+    "dbfId": 95276,
+    "name": "亡语者姐妹",
+    "tier": 6,
+    "attack": 4,
+    "health": 11,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "在一个友方随从<b>复生</b>后，使你的亡灵永久获得+1/+3。",
+    "tags": [
+      "REBORN"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_020.jpg"
+  },
+  {
+    "id": "BG23_190",
+    "dbfId": 92882,
+    "name": "光明使者乌瑟尔",
+    "tier": 6,
+    "attack": 5,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>\n将一个随从的攻击力和生命值变为15。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_190.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_190.jpg"
+  },
+  {
+    "id": "BG20_303",
+    "dbfId": 70165,
+    "name": "卡尔加",
+    "tier": 6,
+    "attack": 4,
+    "health": 4,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在你的回合结束时，对所有友方随从各使用一张<b>鲜血宝石</b>。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG20_303.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG20_303.jpg"
+  },
+  {
+    "id": "BG25_050",
+    "dbfId": 98867,
+    "name": "太阳巨人守护者",
+    "tier": 6,
+    "attack": 6,
+    "health": 6,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>圣盾</b>，<b>复生</b>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_050.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_050.jpg"
+  },
+  {
+    "id": "BGS_041",
+    "dbfId": 60630,
+    "name": "奥术守护者卡雷苟斯",
+    "tier": 6,
+    "attack": 4,
+    "health": 12,
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "text": "在你使用一张<b>战吼</b>随从牌后，使你的龙获得+1/+1。",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_041.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_041.jpg"
+  },
+  {
+    "id": "BG22_403",
+    "dbfId": 87084,
+    "name": "小瞎眼",
+    "tier": 6,
+    "attack": 8,
+    "health": 5,
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "text": "在你的回合结束时，左侧的鱼人触发其<b>战吼</b>。",
+    "tags": [
+      "BATTLECRY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG22_403.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_403.jpg"
+  },
+  {
+    "id": "BGS_018",
+    "dbfId": 59955,
+    "name": "巨狼戈德林",
+    "tier": 6,
+    "attack": 4,
+    "health": 4,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>亡语：</b>使你的野兽获得+5/+5。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_018.jpg"
+  },
+  {
+    "id": "BGS_022",
+    "dbfId": 60040,
+    "name": "扎普·斯里维克",
+    "tier": 6,
+    "attack": 7,
+    "health": 10,
+    "race": null,
+    "races": [],
+    "text": "<b>风怒</b>\n该随从总会攻击攻击力最低的敌方随从。",
+    "tags": [
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_022.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_022.jpg"
+  },
+  {
+    "id": "BG23_018",
+    "dbfId": 80756,
+    "name": "暗视长者",
+    "tier": 6,
+    "attack": 6,
+    "health": 7,
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "text": "在你花掉5枚铸币后，对四个友方野猪人各使用一张<b>鲜血宝石</b>。<i>（还剩5枚！）</i>",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_018.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_018.jpg"
+  },
+  {
+    "id": "BG25_807",
+    "dbfId": 95469,
+    "name": "机械加拉克苏斯",
+    "tier": 6,
+    "attack": 3,
+    "health": 15,
+    "race": "DEMON",
+    "races": [
+      "MECHANICAL",
+      "DEMON"
+    ],
+    "text": "<b>战吼：</b>随机将一张机械-恶魔牌置入你的手牌。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_807.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_807.jpg"
+  },
+  {
+    "id": "BG21_025",
+    "dbfId": 72391,
+    "name": "欧米茄破坏者",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "<b>亡语：</b>召唤五个1/1的微型机器人。每有一个放不下的机器人，便使你的机械获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_025.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_025.jpg"
+  },
+  {
+    "id": "BG25_009",
+    "dbfId": 95263,
+    "name": "永恒召唤者",
+    "tier": 6,
+    "attack": 8,
+    "health": 1,
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "text": "<b>亡语：</b>召唤2个永恒骑士。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_009.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_009.jpg"
+  },
+  {
+    "id": "BG21_011",
+    "dbfId": 72044,
+    "name": "海鲜投喂手",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "<b>战吼：</b>使一个鱼人变成金色。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_011.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_011.jpg"
+  },
+  {
+    "id": "BGS_121",
+    "dbfId": 64062,
+    "name": "温和的灯神",
+    "tier": 6,
+    "attack": 4,
+    "health": 5,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>嘲讽</b>，<b>亡语：</b>随机将另一个元素置入你的手牌，并召唤一个它的复制。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_121.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_121.jpg"
+  },
+  {
+    "id": "BG21_024",
+    "dbfId": 72389,
+    "name": "滑油机器人",
+    "tier": 6,
+    "attack": 4,
+    "health": 7,
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "text": "在一个友方随从失去<b>圣盾</b>后，使其永久获得+2/+2。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_024.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_024.jpg"
+  },
+  {
+    "id": "BG23_013",
+    "dbfId": 80751,
+    "name": "潮汐主母阿茜萨",
+    "tier": 6,
+    "attack": 7,
+    "health": 8,
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "text": "在你施放一个法术后，使三个友方纳迦获得+1/+1。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_013.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_013.jpg"
+  },
+  {
+    "id": "BGS_124",
+    "dbfId": 64081,
+    "name": "炎魔副官加尔",
+    "tier": 6,
+    "attack": 8,
+    "health": 8,
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "text": "<b>嘲讽</b>\n在你使用一张元素牌后，你每有一个元素，便获得+1生命值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_124.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_124.jpg"
+  },
+  {
+    "id": "BG23_015",
+    "dbfId": 80753,
+    "name": "照看者奥戈佐亚",
+    "tier": 6,
+    "attack": 3,
+    "health": 7,
+    "race": null,
+    "races": [],
+    "text": "<b>塑造法术：发现</b>一张纳迦牌。",
+    "tags": [
+      "DISCOVER"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG23_015.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG23_015.jpg"
+  },
+  {
+    "id": "BGS_040",
+    "dbfId": 60629,
+    "name": "红衣纳迪娜",
+    "tier": 6,
+    "attack": 7,
+    "health": 4,
+    "race": null,
+    "races": [],
+    "text": "<b>亡语：</b>使你的龙获得<b>圣盾</b>。",
+    "tags": [
+      "DIVINE_SHIELD"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_040.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_040.jpg"
+  },
+  {
+    "id": "BG24_712",
+    "dbfId": 97490,
+    "name": "自行堡垒",
+    "tier": 6,
+    "attack": 4,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "在你的回合结束时，使4个友方<b>嘲讽</b>随从获得+4/+4。",
+    "tags": [
+      "TAUNT"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_712.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_712.jpg"
+  },
+  {
+    "id": "BG24_020",
+    "dbfId": 92408,
+    "name": "茶水大师西塔尔",
+    "tier": 6,
+    "attack": 6,
+    "health": 6,
+    "race": null,
+    "races": [],
+    "text": "在你使用没有随从类型的随从牌后，使3个不同类型的友方随从获得+2/+2。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG24_020.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG24_020.jpg"
+  },
+  {
+    "id": "BG22_402",
+    "dbfId": 86783,
+    "name": "螳螂妖女皇",
+    "tier": 6,
+    "attack": 5,
+    "health": 5,
+    "race": null,
+    "races": [],
+    "text": "<b>剧毒</b>。<b>战斗开始时：</b>你每有一个随从类型，便从+5/+5，<b>风怒</b>，<b>圣盾</b>或<b>嘲讽</b>中获得一项。",
+    "tags": [
+      "DIVINE_SHIELD",
+      "TAUNT",
+      "WINDFURY"
+    ],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG22_402.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG22_402.jpg"
+  },
+  {
+    "id": "BG25_042",
+    "dbfId": 97555,
+    "name": "邪能践踏者",
+    "tier": 6,
+    "attack": 3,
+    "health": 7,
+    "race": "DEMON",
+    "races": [
+      "DEMON",
+      "BEAST"
+    ],
+    "text": "在战斗中，在你召唤一个随从后，使你的所有随从获得+3攻击力。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_042.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_042.jpg"
+  },
+  {
+    "id": "BG25_044",
+    "dbfId": 96865,
+    "name": "金枪格蕾塔",
+    "tier": 6,
+    "attack": 2,
+    "health": 9,
+    "race": "NAGA",
+    "races": [
+      "NAGA",
+      "PIRATE"
+    ],
+    "text": "<b>塑造法术：</b>直到下回合，使一个不同的友方海盗或纳迦变为金色。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG25_044.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG25_044.jpg"
+  },
+  {
+    "id": "BGS_008",
+    "dbfId": 59687,
+    "name": "阴森巨蟒",
+    "tier": 6,
+    "attack": 7,
+    "health": 7,
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "text": "<b>亡语：</b>随机召唤\n两个<b>亡语</b>随从。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BGS_008.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BGS_008.jpg"
+  },
+  {
+    "id": "BG21_005",
+    "dbfId": 72067,
+    "name": "饥饿的魔蝠",
+    "tier": 6,
+    "attack": 9,
+    "health": 5,
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "text": "在你的回合结束时，每个友方恶魔吞食鲍勃的酒馆中的一个随从，获得其属性值。",
+    "tags": [],
+    "image": "https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/BG21_005.png",
+    "art": "https://art.hearthstonejson.com/v1/256x/BG21_005.jpg"
+  }
+]
